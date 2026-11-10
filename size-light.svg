@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="258" viewBox="-12 -12 864 258" role="img" aria-label="Binary size of AWS CLI, aws3, s5cmd, s7cmd">
+<style>
+text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #59636e; }
+.title { font-size: 15px; font-weight: 600; fill: #1f2328; }
+.legend { font-size: 12px; }
+.sub { font-size: 12.5px; font-weight: 500; fill: #1f2328; }
+.tool { font-size: 12.5px; }
+.tool.me { font-weight: 600; fill: #1f2328; }
+.val, .tick { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; font-size: 10.5px; }
+.val { paint-order: stroke; stroke: #ffffff; stroke-width: 4px; stroke-linejoin: round; }
+.val.me { stroke: #f3f4f6; }
+.tick { fill: #818b98; }
+.grid { stroke: #e6e8eb; stroke-width: 1; }
+.axis { stroke: #818b98; stroke-width: 1; }
+.band { fill: #f3f4f6; }
+.bg { fill: #ffffff; }
+.s0 { fill: #2a78d6; }
+.s1 { fill: #eb6834; }
+.default { fill: #1baf7a; }
+</style>
+<rect class="bg" x="-12" y="-12" width="864" height="258" rx="6"/>
+<text class="title" x="0" y="16">Binary size on Linux</text>
+<text class="sub" x="0.0" y="42">Archive size</text>
+<line class="grid" x1="58.0" x2="58.0" y1="54" y2="190"/>
+<text class="tick" x="58.0" y="204" text-anchor="middle">0</text>
+<line class="grid" x1="129.0" x2="129.0" y1="54" y2="190"/>
+<text class="tick" x="129.0" y="204" text-anchor="middle">20</text>
+<line class="grid" x1="200.0" x2="200.0" y1="54" y2="190"/>
+<text class="tick" x="200.0" y="204" text-anchor="middle">40</text>
+<line class="grid" x1="271.0" x2="271.0" y1="54" y2="190"/>
+<text class="tick" x="271.0" y="204" text-anchor="middle">60</text>
+<line class="grid" x1="342.0" x2="342.0" y1="54" y2="190"/>
+<text class="tick" x="342.0" y="204" text-anchor="middle">80</text>
+<text class="tick" x="351.3" y="204">MiB</text>
+<text class="tool" x="4.0" y="75.5">AWS CLI</text>
+<path class="s0" d="M58.0,60.0H308.3Q311.3,60.0 311.3,63.0V67.0Q311.3,70.0 308.3,70.0H58.0Z"/>
+<text class="val" x="316.3" y="68.5">71.4 MiB</text>
+<path class="s1" d="M58.0,72.0H299.7Q302.7,72.0 302.7,75.0V79.0Q302.7,82.0 299.7,82.0H58.0Z"/>
+<text class="val" x="307.7" y="80.5">68.9 MiB</text>
+<rect class="band" x="0.0" y="88" width="408.0" height="34" rx="4"/>
+<text class="tool me" x="4.0" y="109.5">aws3</text>
+<path class="s0" d="M58.0,94.0H71.4Q74.4,94.0 74.4,97.0V101.0Q74.4,104.0 71.4,104.0H58.0Z"/>
+<text class="val me" x="79.4" y="102.5">4.6 MiB</text>
+<path class="s1" d="M58.0,106.0H70.5Q73.5,106.0 73.5,109.0V113.0Q73.5,116.0 70.5,116.0H58.0Z"/>
+<text class="val me" x="78.5" y="114.5">4.4 MiB</text>
+<text class="tool" x="4.0" y="143.5">s5cmd</text>
+<path class="s0" d="M58.0,128.0H72.1Q75.1,128.0 75.1,131.0V135.0Q75.1,138.0 72.1,138.0H58.0Z"/>
+<text class="val" x="80.1" y="136.5">4.8 MiB</text>
+<path class="s1" d="M58.0,140.0H70.6Q73.6,140.0 73.6,143.0V147.0Q73.6,150.0 70.6,150.0H58.0Z"/>
+<text class="val" x="78.6" y="148.5">4.4 MiB</text>
+<text class="tool" x="4.0" y="177.5">s7cmd</text>
+<path class="s0" d="M58.0,162.0H93.4Q96.4,162.0 96.4,165.0V169.0Q96.4,172.0 93.4,172.0H58.0Z"/>
+<text class="val" x="101.4" y="170.5">10.8 MiB</text>
+<path class="s1" d="M58.0,174.0H91.3Q94.3,174.0 94.3,177.0V181.0Q94.3,184.0 91.3,184.0H58.0Z"/>
+<text class="val" x="99.3" y="182.5">10.2 MiB</text>
+<line class="axis" x1="58.0" x2="58.0" y1="54" y2="190"/>
+<text class="sub" x="432.0" y="42">Installed size</text>
+<line class="grid" x1="490.0" x2="490.0" y1="54" y2="190"/>
+<text class="tick" x="490.0" y="204" text-anchor="middle">0</text>
+<line class="grid" x1="584.7" x2="584.7" y1="54" y2="190"/>
+<text class="tick" x="584.7" y="204" text-anchor="middle">100</text>
+<line class="grid" x1="679.3" x2="679.3" y1="54" y2="190"/>
+<text class="tick" x="679.3" y="204" text-anchor="middle">200</text>
+<line class="grid" x1="774.0" x2="774.0" y1="54" y2="190"/>
+<text class="tick" x="774.0" y="204" text-anchor="middle">300</text>
+<text class="tick" x="786.5" y="204">MiB</text>
+<text class="tool" x="436.0" y="75.5">AWS CLI</text>
+<path class="s0" d="M490.0,60.0H724.8Q727.8,60.0 727.8,63.0V67.0Q727.8,70.0 724.8,70.0H490.0Z"/>
+<text class="val" x="732.8" y="68.5">251 MiB</text>
+<path class="s1" d="M490.0,72.0H718.2Q721.2,72.0 721.2,75.0V79.0Q721.2,82.0 718.2,82.0H490.0Z"/>
+<text class="val" x="726.2" y="80.5">244 MiB</text>
+<rect class="band" x="432.0" y="88" width="408.0" height="34" rx="4"/>
+<text class="tool me" x="436.0" y="109.5">aws3</text>
+<path class="s0" d="M490.0,94.0H496.9Q499.9,94.0 499.9,97.0V101.0Q499.9,104.0 496.9,104.0H490.0Z"/>
+<text class="val me" x="504.9" y="102.5">10.5 MiB</text>
+<path class="s1" d="M490.0,106.0H496.0Q499.0,106.0 499.0,109.0V113.0Q499.0,116.0 496.0,116.0H490.0Z"/>
+<text class="val me" x="504.0" y="114.5">9.5 MiB</text>
+<text class="tool" x="436.0" y="143.5">s5cmd</text>
+<path class="s0" d="M490.0,128.0H502.9Q505.9,128.0 505.9,131.0V135.0Q505.9,138.0 502.9,138.0H490.0Z"/>
+<text class="val" x="510.9" y="136.5">16.8 MiB</text>
+<path class="s1" d="M490.0,140.0H502.7Q505.7,140.0 505.7,143.0V147.0Q505.7,150.0 502.7,150.0H490.0Z"/>
+<text class="val" x="510.7" y="148.5">16.6 MiB</text>
+<text class="tool" x="436.0" y="177.5">s7cmd</text>
+<path class="s0" d="M490.0,162.0H512.7Q515.7,162.0 515.7,165.0V169.0Q515.7,172.0 512.7,172.0H490.0Z"/>
+<text class="val" x="520.7" y="170.5">27.1 MiB</text>
+<path class="s1" d="M490.0,174.0H509.6Q512.6,174.0 512.6,177.0V181.0Q512.6,184.0 509.6,184.0H490.0Z"/>
+<text class="val" x="517.6" y="182.5">23.9 MiB</text>
+<line class="axis" x1="490.0" x2="490.0" y1="54" y2="190"/>
+<rect class="s0" x="0" y="218" width="12" height="12" rx="3"/>
+<text class="legend" x="18" y="228.5">x86_64</text>
+<rect class="s1" x="130" y="218" width="12" height="12" rx="3"/>
+<text class="legend" x="148" y="228.5">aarch64</text>
+</svg>
