@@ -23,28 +23,26 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <text class="sub" x="0.0" y="42">Wall time</text>
 <line class="grid" x1="58.0" x2="58.0" y1="54" y2="142"/>
 <text class="tick" x="58.0" y="156" text-anchor="middle">0</text>
-<line class="grid" x1="93.0" x2="93.0" y1="54" y2="142"/>
-<text class="tick" x="93.0" y="156" text-anchor="middle">0.2</text>
-<line class="grid" x1="128.0" x2="128.0" y1="54" y2="142"/>
-<text class="tick" x="128.0" y="156" text-anchor="middle">0.4</text>
-<line class="grid" x1="163.0" x2="163.0" y1="54" y2="142"/>
-<text class="tick" x="163.0" y="156" text-anchor="middle">0.6</text>
+<line class="grid" x1="104.7" x2="104.7" y1="54" y2="142"/>
+<text class="tick" x="104.7" y="156" text-anchor="middle">0.2</text>
+<line class="grid" x1="151.3" x2="151.3" y1="54" y2="142"/>
+<text class="tick" x="151.3" y="156" text-anchor="middle">0.4</text>
 <line class="grid" x1="198.0" x2="198.0" y1="54" y2="142"/>
-<text class="tick" x="198.0" y="156" text-anchor="middle">0.8</text>
+<text class="tick" x="198.0" y="156" text-anchor="middle">0.6</text>
 <text class="tick" x="210.4" y="156">s</text>
 <text class="tool" x="4.0" y="69.5">aws s3</text>
-<path class="default" d="M58.0,60.0H182.9Q185.9,60.0 185.9,63.0V67.0Q185.9,70.0 182.9,70.0H58.0Z"/>
-<text class="val" x="190.9" y="68.5">0.73 s</text>
+<path class="default" d="M58.0,60.0H168.6Q171.6,60.0 171.6,63.0V67.0Q171.6,70.0 168.6,70.0H58.0Z"/>
+<text class="val" x="176.6" y="68.5">0.49 s</text>
 <rect class="band" x="0.0" y="76" width="264.0" height="22" rx="4"/>
 <text class="tool me" x="4.0" y="91.5">aws3</text>
-<path class="default" d="M58.0,82.0H105.2Q108.2,82.0 108.2,85.0V89.0Q108.2,92.0 105.2,92.0H58.0Z"/>
-<text class="val me" x="113.2" y="90.5">0.29 s</text>
+<path class="default" d="M58.0,82.0H119.7Q122.7,82.0 122.7,85.0V89.0Q122.7,92.0 119.7,92.0H58.0Z"/>
+<text class="val me" x="127.7" y="90.5">0.28 s</text>
 <text class="tool" x="4.0" y="113.5">s5cmd</text>
-<path class="default" d="M58.0,104.0H96.8Q99.8,104.0 99.8,107.0V111.0Q99.8,114.0 96.8,114.0H58.0Z"/>
-<text class="val" x="104.8" y="112.5">0.24 s</text>
+<path class="default" d="M58.0,104.0H105.9Q108.9,104.0 108.9,107.0V111.0Q108.9,114.0 105.9,114.0H58.0Z"/>
+<text class="val" x="113.9" y="112.5">0.22 s</text>
 <text class="tool" x="4.0" y="135.5">s7cmd</text>
-<path class="default" d="M58.0,126.0H117.7Q120.7,126.0 120.7,129.0V133.0Q120.7,136.0 117.7,136.0H58.0Z"/>
-<text class="val" x="125.7" y="134.5">0.36 s</text>
+<path class="default" d="M58.0,126.0H123.4Q126.4,126.0 126.4,129.0V133.0Q126.4,136.0 123.4,136.0H58.0Z"/>
+<text class="val" x="131.4" y="134.5">0.29 s</text>
 <line class="axis" x1="58.0" x2="58.0" y1="54" y2="142"/>
 <text class="sub" x="288.0" y="42">CPU time</text>
 <line class="grid" x1="346.0" x2="346.0" y1="54" y2="142"/>
@@ -59,18 +57,18 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <text class="tick" x="486.0" y="156" text-anchor="middle">0.4</text>
 <text class="tick" x="498.4" y="156">s</text>
 <text class="tool" x="292.0" y="69.5">aws s3</text>
-<path class="default" d="M346.0,60.0H455.1Q458.1,60.0 458.1,63.0V67.0Q458.1,70.0 455.1,70.0H346.0Z"/>
-<text class="val" x="463.1" y="68.5">0.32 s</text>
+<path class="default" d="M346.0,60.0H448.9Q451.9,60.0 451.9,63.0V67.0Q451.9,70.0 448.9,70.0H346.0Z"/>
+<text class="val" x="456.9" y="68.5">0.30 s</text>
 <rect class="band" x="288.0" y="76" width="264.0" height="22" rx="4"/>
 <text class="tool me" x="292.0" y="91.5">aws3</text>
-<path class="default" d="M346.0,82.0H357.1Q360.1,82.0 360.1,85.0V89.0Q360.1,92.0 357.1,92.0H346.0Z"/>
-<text class="val me" x="365.1" y="90.5">0.04 s</text>
+<path class="default" d="M346.0,82.0H357.4Q360.4,82.0 360.4,85.0V89.0Q360.4,92.0 357.4,92.0H346.0Z"/>
+<text class="val me" x="365.4" y="90.5">0.04 s</text>
 <text class="tool" x="292.0" y="113.5">s5cmd</text>
-<path class="default" d="M346.0,104.0H364.6Q367.6,104.0 367.6,107.0V111.0Q367.6,114.0 364.6,114.0H346.0Z"/>
-<text class="val" x="372.6" y="112.5">0.06 s</text>
+<path class="default" d="M346.0,104.0H360.7Q363.7,104.0 363.7,107.0V111.0Q363.7,114.0 360.7,114.0H346.0Z"/>
+<text class="val" x="368.7" y="112.5">0.05 s</text>
 <text class="tool" x="292.0" y="135.5">s7cmd</text>
-<path class="default" d="M346.0,126.0H378.4Q381.4,126.0 381.4,129.0V133.0Q381.4,136.0 378.4,136.0H346.0Z"/>
-<text class="val" x="386.4" y="134.5">0.10 s</text>
+<path class="default" d="M346.0,126.0H372.9Q375.9,126.0 375.9,129.0V133.0Q375.9,136.0 372.9,136.0H346.0Z"/>
+<text class="val" x="380.9" y="134.5">0.09 s</text>
 <line class="axis" x1="346.0" x2="346.0" y1="54" y2="142"/>
 <text class="sub" x="576.0" y="42">Memory</text>
 <line class="grid" x1="634.0" x2="634.0" y1="54" y2="142"/>
@@ -87,47 +85,45 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <text class="tick" x="774.0" y="156" text-anchor="middle">100</text>
 <text class="tick" x="786.5" y="156">MiB</text>
 <text class="tool" x="580.0" y="69.5">aws s3</text>
-<path class="default" d="M634.0,60.0H747.2Q750.2,60.0 750.2,63.0V67.0Q750.2,70.0 747.2,70.0H634.0Z"/>
-<text class="val" x="755.2" y="68.5">83.0 MiB</text>
+<path class="default" d="M634.0,60.0H746.8Q749.8,60.0 749.8,63.0V67.0Q749.8,70.0 746.8,70.0H634.0Z"/>
+<text class="val" x="754.8" y="68.5">82.7 MiB</text>
 <rect class="band" x="576.0" y="76" width="264.0" height="22" rx="4"/>
 <text class="tool me" x="580.0" y="91.5">aws3</text>
-<path class="default" d="M634.0,82.0H652.1Q655.1,82.0 655.1,85.0V89.0Q655.1,92.0 652.1,92.0H634.0Z"/>
-<text class="val me" x="660.1" y="90.5">15.0 MiB</text>
+<path class="default" d="M634.0,82.0H652.7Q655.7,82.0 655.7,85.0V89.0Q655.7,92.0 652.7,92.0H634.0Z"/>
+<text class="val me" x="660.7" y="90.5">15.5 MiB</text>
 <text class="tool" x="580.0" y="113.5">s5cmd</text>
-<path class="default" d="M634.0,104.0H674.9Q677.9,104.0 677.9,107.0V111.0Q677.9,114.0 674.9,114.0H634.0Z"/>
-<text class="val" x="682.9" y="112.5">31.4 MiB</text>
+<path class="default" d="M634.0,104.0H675.0Q678.0,104.0 678.0,107.0V111.0Q678.0,114.0 675.0,114.0H634.0Z"/>
+<text class="val" x="683.0" y="112.5">31.5 MiB</text>
 <text class="tool" x="580.0" y="135.5">s7cmd</text>
-<path class="default" d="M634.0,126.0H670.2Q673.2,126.0 673.2,129.0V133.0Q673.2,136.0 670.2,136.0H634.0Z"/>
-<text class="val" x="678.2" y="134.5">28.0 MiB</text>
+<path class="default" d="M634.0,126.0H669.8Q672.8,126.0 672.8,129.0V133.0Q672.8,136.0 669.8,136.0H634.0Z"/>
+<text class="val" x="677.8" y="134.5">27.7 MiB</text>
 <line class="axis" x1="634.0" x2="634.0" y1="54" y2="142"/>
 <text class="title" x="0" y="202">List 10000 objects</text>
 <text class="sub" x="0.0" y="228">Wall time</text>
 <line class="grid" x1="58.0" x2="58.0" y1="240" y2="328"/>
 <text class="tick" x="58.0" y="342" text-anchor="middle">0</text>
-<line class="grid" x1="86.0" x2="86.0" y1="240" y2="328"/>
-<text class="tick" x="86.0" y="342" text-anchor="middle">0.5</text>
-<line class="grid" x1="114.0" x2="114.0" y1="240" y2="328"/>
-<text class="tick" x="114.0" y="342" text-anchor="middle">1</text>
-<line class="grid" x1="142.0" x2="142.0" y1="240" y2="328"/>
-<text class="tick" x="142.0" y="342" text-anchor="middle">1.5</text>
-<line class="grid" x1="170.0" x2="170.0" y1="240" y2="328"/>
-<text class="tick" x="170.0" y="342" text-anchor="middle">2</text>
+<line class="grid" x1="93.0" x2="93.0" y1="240" y2="328"/>
+<text class="tick" x="93.0" y="342" text-anchor="middle">0.5</text>
+<line class="grid" x1="128.0" x2="128.0" y1="240" y2="328"/>
+<text class="tick" x="128.0" y="342" text-anchor="middle">1</text>
+<line class="grid" x1="163.0" x2="163.0" y1="240" y2="328"/>
+<text class="tick" x="163.0" y="342" text-anchor="middle">1.5</text>
 <line class="grid" x1="198.0" x2="198.0" y1="240" y2="328"/>
-<text class="tick" x="198.0" y="342" text-anchor="middle">2.5</text>
-<text class="tick" x="210.4" y="342">s</text>
+<text class="tick" x="198.0" y="342" text-anchor="middle">2</text>
+<text class="tick" x="204.2" y="342">s</text>
 <text class="tool" x="4.0" y="255.5">aws s3</text>
-<path class="default" d="M58.0,246.0H167.3Q170.3,246.0 170.3,249.0V253.0Q170.3,256.0 167.3,256.0H58.0Z"/>
-<text class="val" x="175.3" y="254.5">2.00 s</text>
+<path class="default" d="M58.0,246.0H191.9Q194.9,246.0 194.9,249.0V253.0Q194.9,256.0 191.9,256.0H58.0Z"/>
+<text class="val" x="199.9" y="254.5">1.96 s</text>
 <rect class="band" x="0.0" y="262" width="264.0" height="22" rx="4"/>
 <text class="tool me" x="4.0" y="277.5">aws3</text>
-<path class="default" d="M58.0,268.0H127.5Q130.5,268.0 130.5,271.0V275.0Q130.5,278.0 127.5,278.0H58.0Z"/>
-<text class="val me" x="135.5" y="276.5">1.30 s</text>
+<path class="default" d="M58.0,268.0H142.3Q145.3,268.0 145.3,271.0V275.0Q145.3,278.0 142.3,278.0H58.0Z"/>
+<text class="val me" x="150.3" y="276.5">1.25 s</text>
 <text class="tool" x="4.0" y="299.5">s5cmd</text>
-<path class="default" d="M58.0,290.0H131.4Q134.4,290.0 134.4,293.0V297.0Q134.4,300.0 131.4,300.0H58.0Z"/>
-<text class="val" x="139.4" y="298.5">1.36 s</text>
+<path class="default" d="M58.0,290.0H156.6Q159.6,290.0 159.6,293.0V297.0Q159.6,300.0 156.6,300.0H58.0Z"/>
+<text class="val" x="164.6" y="298.5">1.45 s</text>
 <text class="tool" x="4.0" y="321.5">s7cmd</text>
-<path class="default" d="M58.0,312.0H131.1Q134.1,312.0 134.1,315.0V319.0Q134.1,322.0 131.1,322.0H58.0Z"/>
-<text class="val" x="139.1" y="320.5">1.36 s</text>
+<path class="default" d="M58.0,312.0H145.1Q148.1,312.0 148.1,315.0V319.0Q148.1,322.0 145.1,322.0H58.0Z"/>
+<text class="val" x="153.1" y="320.5">1.29 s</text>
 <line class="axis" x1="58.0" x2="58.0" y1="240" y2="328"/>
 <text class="sub" x="288.0" y="228">CPU time</text>
 <line class="grid" x1="346.0" x2="346.0" y1="240" y2="328"/>
@@ -142,18 +138,18 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <text class="tick" x="486.0" y="342" text-anchor="middle">1</text>
 <text class="tick" x="492.1" y="342">s</text>
 <text class="tool" x="292.0" y="255.5">aws s3</text>
-<path class="default" d="M346.0,246.0H459.9Q462.9,246.0 462.9,249.0V253.0Q462.9,256.0 459.9,256.0H346.0Z"/>
-<text class="val" x="467.9" y="254.5">0.83 s</text>
+<path class="default" d="M346.0,246.0H458.9Q461.9,246.0 461.9,249.0V253.0Q461.9,256.0 458.9,256.0H346.0Z"/>
+<text class="val" x="466.9" y="254.5">0.83 s</text>
 <rect class="band" x="288.0" y="262" width="264.0" height="22" rx="4"/>
 <text class="tool me" x="292.0" y="277.5">aws3</text>
-<path class="default" d="M346.0,268.0H365.5Q368.5,268.0 368.5,271.0V275.0Q368.5,278.0 365.5,278.0H346.0Z"/>
-<text class="val me" x="373.5" y="276.5">0.16 s</text>
+<path class="default" d="M346.0,268.0H366.2Q369.2,268.0 369.2,271.0V275.0Q369.2,278.0 366.2,278.0H346.0Z"/>
+<text class="val me" x="374.2" y="276.5">0.17 s</text>
 <text class="tool" x="292.0" y="299.5">s5cmd</text>
-<path class="default" d="M346.0,290.0H401.4Q404.4,290.0 404.4,293.0V297.0Q404.4,300.0 401.4,300.0H346.0Z"/>
-<text class="val" x="409.4" y="298.5">0.42 s</text>
+<path class="default" d="M346.0,290.0H401.2Q404.2,290.0 404.2,293.0V297.0Q404.2,300.0 401.2,300.0H346.0Z"/>
+<text class="val" x="409.2" y="298.5">0.42 s</text>
 <text class="tool" x="292.0" y="321.5">s7cmd</text>
-<path class="default" d="M346.0,312.0H370.6Q373.6,312.0 373.6,315.0V319.0Q373.6,322.0 370.6,322.0H346.0Z"/>
-<text class="val" x="378.6" y="320.5">0.20 s</text>
+<path class="default" d="M346.0,312.0H371.9Q374.9,312.0 374.9,315.0V319.0Q374.9,322.0 371.9,322.0H346.0Z"/>
+<text class="val" x="379.9" y="320.5">0.21 s</text>
 <line class="axis" x1="346.0" x2="346.0" y1="240" y2="328"/>
 <text class="sub" x="576.0" y="228">Memory</text>
 <line class="grid" x1="634.0" x2="634.0" y1="240" y2="328"/>
@@ -170,18 +166,18 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <text class="tick" x="774.0" y="342" text-anchor="middle">100</text>
 <text class="tick" x="786.5" y="342">MiB</text>
 <text class="tool" x="580.0" y="255.5">aws s3</text>
-<path class="default" d="M634.0,246.0H748.3Q751.3,246.0 751.3,249.0V253.0Q751.3,256.0 748.3,256.0H634.0Z"/>
-<text class="val" x="756.3" y="254.5">83.8 MiB</text>
+<path class="default" d="M634.0,246.0H748.5Q751.5,246.0 751.5,249.0V253.0Q751.5,256.0 748.5,256.0H634.0Z"/>
+<text class="val" x="756.5" y="254.5">83.9 MiB</text>
 <rect class="band" x="576.0" y="262" width="264.0" height="22" rx="4"/>
 <text class="tool me" x="580.0" y="277.5">aws3</text>
-<path class="default" d="M634.0,268.0H654.2Q657.2,268.0 657.2,271.0V275.0Q657.2,278.0 654.2,278.0H634.0Z"/>
-<text class="val me" x="662.2" y="276.5">16.5 MiB</text>
+<path class="default" d="M634.0,268.0H654.3Q657.3,268.0 657.3,271.0V275.0Q657.3,278.0 654.3,278.0H634.0Z"/>
+<text class="val me" x="662.3" y="276.5">16.6 MiB</text>
 <text class="tool" x="580.0" y="299.5">s5cmd</text>
-<path class="default" d="M634.0,290.0H697.0Q700.0,290.0 700.0,293.0V297.0Q700.0,300.0 697.0,300.0H634.0Z"/>
-<text class="val" x="705.0" y="298.5">47.1 MiB</text>
+<path class="default" d="M634.0,290.0H696.4Q699.4,290.0 699.4,293.0V297.0Q699.4,300.0 696.4,300.0H634.0Z"/>
+<text class="val" x="704.4" y="298.5">46.7 MiB</text>
 <text class="tool" x="580.0" y="321.5">s7cmd</text>
-<path class="default" d="M634.0,312.0H686.1Q689.1,312.0 689.1,315.0V319.0Q689.1,322.0 686.1,322.0H634.0Z"/>
-<text class="val" x="694.1" y="320.5">39.4 MiB</text>
+<path class="default" d="M634.0,312.0H683.0Q686.0,312.0 686.0,315.0V319.0Q686.0,322.0 683.0,322.0H634.0Z"/>
+<text class="val" x="691.0" y="320.5">37.1 MiB</text>
 <line class="axis" x1="634.0" x2="634.0" y1="240" y2="328"/>
 <text class="title" x="0" y="388">Upload 1000 files of 16 KiB</text>
 <text class="sub" x="0.0" y="414">Wall time</text>
@@ -197,34 +193,34 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <text class="tick" x="198.0" y="624" text-anchor="middle">8</text>
 <text class="tick" x="204.2" y="624">s</text>
 <text class="tool" x="4.0" y="453.5">aws s3</text>
-<path class="default" d="M58.0,432.0H175.9Q178.9,432.0 178.9,435.0V439.0Q178.9,442.0 175.9,442.0H58.0Z"/>
-<text class="val" x="183.9" y="440.5">6.91 s</text>
-<path class="s0" d="M58.0,444.0H171.5Q174.5,444.0 174.5,447.0V451.0Q174.5,454.0 171.5,454.0H58.0Z"/>
-<text class="val" x="179.5" y="452.5">6.66 s</text>
-<path class="s1" d="M58.0,456.0H174.9Q177.9,456.0 177.9,459.0V463.0Q177.9,466.0 174.9,466.0H58.0Z"/>
-<text class="val" x="182.9" y="464.5">6.85 s</text>
+<path class="default" d="M58.0,432.0H173.9Q176.9,432.0 176.9,435.0V439.0Q176.9,442.0 173.9,442.0H58.0Z"/>
+<text class="val" x="181.9" y="440.5">6.80 s</text>
+<path class="s0" d="M58.0,444.0H177.1Q180.1,444.0 180.1,447.0V451.0Q180.1,454.0 177.1,454.0H58.0Z"/>
+<text class="val" x="185.1" y="452.5">6.98 s</text>
+<path class="s1" d="M58.0,456.0H173.1Q176.1,456.0 176.1,459.0V463.0Q176.1,466.0 173.1,466.0H58.0Z"/>
+<text class="val" x="181.1" y="464.5">6.75 s</text>
 <rect class="band" x="0.0" y="472" width="264.0" height="46" rx="4"/>
 <text class="tool me" x="4.0" y="499.5">aws3</text>
-<path class="default" d="M58.0,478.0H78.1Q81.1,478.0 81.1,481.0V485.0Q81.1,488.0 78.1,488.0H58.0Z"/>
-<text class="val me" x="86.1" y="486.5">1.32 s</text>
-<path class="s0" d="M58.0,490.0H165.2Q168.2,490.0 168.2,493.0V497.0Q168.2,500.0 165.2,500.0H58.0Z"/>
-<text class="val me" x="173.2" y="498.5">6.30 s</text>
-<path class="s1" d="M58.0,502.0H78.7Q81.7,502.0 81.7,505.0V509.0Q81.7,512.0 78.7,512.0H58.0Z"/>
-<text class="val me" x="86.7" y="510.5">1.35 s</text>
+<path class="default" d="M58.0,478.0H78.3Q81.3,478.0 81.3,481.0V485.0Q81.3,488.0 78.3,488.0H58.0Z"/>
+<text class="val me" x="86.3" y="486.5">1.33 s</text>
+<path class="s0" d="M58.0,490.0H166.8Q169.8,490.0 169.8,493.0V497.0Q169.8,500.0 166.8,500.0H58.0Z"/>
+<text class="val me" x="174.8" y="498.5">6.39 s</text>
+<path class="s1" d="M58.0,502.0H80.7Q83.7,502.0 83.7,505.0V509.0Q83.7,512.0 80.7,512.0H58.0Z"/>
+<text class="val me" x="88.7" y="510.5">1.47 s</text>
 <text class="tool" x="4.0" y="545.5">s5cmd</text>
-<path class="default" d="M58.0,524.0H75.2Q78.2,524.0 78.2,527.0V531.0Q78.2,534.0 75.2,534.0H58.0Z"/>
-<text class="val" x="83.2" y="532.5">1.15 s</text>
-<path class="s0" d="M58.0,536.0H178.5Q181.5,536.0 181.5,539.0V543.0Q181.5,546.0 178.5,546.0H58.0Z"/>
-<text class="val" x="186.5" y="544.5">7.06 s</text>
-<path class="s1" d="M58.0,548.0H81.2Q84.2,548.0 84.2,551.0V555.0Q84.2,558.0 81.2,558.0H58.0Z"/>
-<text class="val" x="89.2" y="556.5">1.50 s</text>
+<path class="default" d="M58.0,524.0H75.1Q78.1,524.0 78.1,527.0V531.0Q78.1,534.0 75.1,534.0H58.0Z"/>
+<text class="val" x="83.1" y="532.5">1.15 s</text>
+<path class="s0" d="M58.0,536.0H178.0Q181.0,536.0 181.0,539.0V543.0Q181.0,546.0 178.0,546.0H58.0Z"/>
+<text class="val" x="186.0" y="544.5">7.03 s</text>
+<path class="s1" d="M58.0,548.0H80.4Q83.4,548.0 83.4,551.0V555.0Q83.4,558.0 80.4,558.0H58.0Z"/>
+<text class="val" x="88.4" y="556.5">1.45 s</text>
 <text class="tool" x="4.0" y="591.5">s7cmd</text>
-<path class="default" d="M58.0,570.0H135.0Q138.0,570.0 138.0,573.0V577.0Q138.0,580.0 135.0,580.0H58.0Z"/>
-<text class="val" x="143.0" y="578.5">4.57 s</text>
-<path class="s0" d="M58.0,582.0H172.7Q175.7,582.0 175.7,585.0V589.0Q175.7,592.0 172.7,592.0H58.0Z"/>
-<text class="val" x="180.7" y="590.5">6.73 s</text>
-<path class="s1" d="M58.0,594.0H83.8Q86.8,594.0 86.8,597.0V601.0Q86.8,604.0 83.8,604.0H58.0Z"/>
-<text class="val" x="91.8" y="602.5">1.65 s</text>
+<path class="default" d="M58.0,570.0H134.2Q137.2,570.0 137.2,573.0V577.0Q137.2,580.0 134.2,580.0H58.0Z"/>
+<text class="val" x="142.2" y="578.5">4.53 s</text>
+<path class="s0" d="M58.0,582.0H173.5Q176.5,582.0 176.5,585.0V589.0Q176.5,592.0 173.5,592.0H58.0Z"/>
+<text class="val" x="181.5" y="590.5">6.77 s</text>
+<path class="s1" d="M58.0,594.0H94.5Q97.5,594.0 97.5,597.0V601.0Q97.5,604.0 94.5,604.0H58.0Z"/>
+<text class="val" x="102.5" y="602.5">2.26 s</text>
 <line class="axis" x1="58.0" x2="58.0" y1="426" y2="610"/>
 <text class="sub" x="288.0" y="414">CPU time</text>
 <line class="grid" x1="346.0" x2="346.0" y1="426" y2="610"/>
@@ -239,34 +235,34 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <text class="tick" x="486.0" y="624" text-anchor="middle">4</text>
 <text class="tick" x="492.1" y="624">s</text>
 <text class="tool" x="292.0" y="453.5">aws s3</text>
-<path class="default" d="M346.0,432.0H450.8Q453.8,432.0 453.8,435.0V439.0Q453.8,442.0 450.8,442.0H346.0Z"/>
-<text class="val" x="458.8" y="440.5">3.08 s</text>
-<path class="s0" d="M346.0,444.0H447.0Q450.0,444.0 450.0,447.0V451.0Q450.0,454.0 447.0,454.0H346.0Z"/>
-<text class="val" x="455.0" y="452.5">2.97 s</text>
-<path class="s1" d="M346.0,456.0H453.6Q456.6,456.0 456.6,459.0V463.0Q456.6,466.0 453.6,466.0H346.0Z"/>
-<text class="val" x="461.6" y="464.5">3.16 s</text>
+<path class="default" d="M346.0,432.0H452.2Q455.2,432.0 455.2,435.0V439.0Q455.2,442.0 452.2,442.0H346.0Z"/>
+<text class="val" x="460.2" y="440.5">3.12 s</text>
+<path class="s0" d="M346.0,444.0H449.4Q452.4,444.0 452.4,447.0V451.0Q452.4,454.0 449.4,454.0H346.0Z"/>
+<text class="val" x="457.4" y="452.5">3.04 s</text>
+<path class="s1" d="M346.0,456.0H452.2Q455.2,456.0 455.2,459.0V463.0Q455.2,466.0 452.2,466.0H346.0Z"/>
+<text class="val" x="460.2" y="464.5">3.12 s</text>
 <rect class="band" x="288.0" y="472" width="264.0" height="46" rx="4"/>
 <text class="tool me" x="292.0" y="499.5">aws3</text>
-<path class="default" d="M346.0,478.0H378.5Q381.5,478.0 381.5,481.0V485.0Q381.5,488.0 378.5,488.0H346.0Z"/>
-<text class="val me" x="386.5" y="486.5">1.02 s</text>
-<path class="s0" d="M346.0,490.0H379.8Q382.8,490.0 382.8,493.0V497.0Q382.8,500.0 379.8,500.0H346.0Z"/>
-<text class="val me" x="387.8" y="498.5">1.05 s</text>
-<path class="s1" d="M346.0,502.0H381.0Q384.0,502.0 384.0,505.0V509.0Q384.0,512.0 381.0,512.0H346.0Z"/>
-<text class="val me" x="389.0" y="510.5">1.09 s</text>
+<path class="default" d="M346.0,478.0H380.0Q383.0,478.0 383.0,481.0V485.0Q383.0,488.0 380.0,488.0H346.0Z"/>
+<text class="val me" x="388.0" y="486.5">1.06 s</text>
+<path class="s0" d="M346.0,490.0H378.5Q381.5,490.0 381.5,493.0V497.0Q381.5,500.0 378.5,500.0H346.0Z"/>
+<text class="val me" x="386.5" y="498.5">1.01 s</text>
+<path class="s1" d="M346.0,502.0H381.9Q384.9,502.0 384.9,505.0V509.0Q384.9,512.0 381.9,512.0H346.0Z"/>
+<text class="val me" x="389.9" y="510.5">1.11 s</text>
 <text class="tool" x="292.0" y="545.5">s5cmd</text>
-<path class="default" d="M346.0,524.0H375.5Q378.5,524.0 378.5,527.0V531.0Q378.5,534.0 375.5,534.0H346.0Z"/>
-<text class="val" x="383.5" y="532.5">0.93 s</text>
-<path class="s0" d="M346.0,536.0H412.5Q415.5,536.0 415.5,539.0V543.0Q415.5,546.0 412.5,546.0H346.0Z"/>
-<text class="val" x="420.5" y="544.5">1.99 s</text>
-<path class="s1" d="M346.0,548.0H377.4Q380.4,548.0 380.4,551.0V555.0Q380.4,558.0 377.4,558.0H346.0Z"/>
-<text class="val" x="385.4" y="556.5">0.98 s</text>
+<path class="default" d="M346.0,524.0H374.9Q377.9,524.0 377.9,527.0V531.0Q377.9,534.0 374.9,534.0H346.0Z"/>
+<text class="val" x="382.9" y="532.5">0.91 s</text>
+<path class="s0" d="M346.0,536.0H415.8Q418.8,536.0 418.8,539.0V543.0Q418.8,546.0 415.8,546.0H346.0Z"/>
+<text class="val" x="423.8" y="544.5">2.08 s</text>
+<path class="s1" d="M346.0,548.0H376.9Q379.9,548.0 379.9,551.0V555.0Q379.9,558.0 376.9,558.0H346.0Z"/>
+<text class="val" x="384.9" y="556.5">0.97 s</text>
 <text class="tool" x="292.0" y="591.5">s7cmd</text>
-<path class="default" d="M346.0,570.0H386.6Q389.6,570.0 389.6,573.0V577.0Q389.6,580.0 386.6,580.0H346.0Z"/>
-<text class="val" x="394.6" y="578.5">1.25 s</text>
-<path class="s0" d="M346.0,582.0H390.3Q393.3,582.0 393.3,585.0V589.0Q393.3,592.0 390.3,592.0H346.0Z"/>
-<text class="val" x="398.3" y="590.5">1.35 s</text>
-<path class="s1" d="M346.0,594.0H390.0Q393.0,594.0 393.0,597.0V601.0Q393.0,604.0 390.0,604.0H346.0Z"/>
-<text class="val" x="398.0" y="602.5">1.34 s</text>
+<path class="default" d="M346.0,570.0H388.4Q391.4,570.0 391.4,573.0V577.0Q391.4,580.0 388.4,580.0H346.0Z"/>
+<text class="val" x="396.4" y="578.5">1.30 s</text>
+<path class="s0" d="M346.0,582.0H391.3Q394.3,582.0 394.3,585.0V589.0Q394.3,592.0 391.3,592.0H346.0Z"/>
+<text class="val" x="399.3" y="590.5">1.38 s</text>
+<path class="s1" d="M346.0,594.0H389.8Q392.8,594.0 392.8,597.0V601.0Q392.8,604.0 389.8,604.0H346.0Z"/>
+<text class="val" x="397.8" y="602.5">1.34 s</text>
 <line class="axis" x1="346.0" x2="346.0" y1="426" y2="610"/>
 <text class="sub" x="576.0" y="414">Memory</text>
 <line class="grid" x1="634.0" x2="634.0" y1="426" y2="610"/>
@@ -279,34 +275,34 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <text class="tick" x="774.0" y="624" text-anchor="middle">300</text>
 <text class="tick" x="786.5" y="624">MiB</text>
 <text class="tool" x="580.0" y="453.5">aws s3</text>
-<path class="default" d="M634.0,432.0H674.1Q677.1,432.0 677.1,435.0V439.0Q677.1,442.0 674.1,442.0H634.0Z"/>
-<text class="val" x="682.1" y="440.5">92.4 MiB</text>
-<path class="s0" d="M634.0,444.0H674.0Q677.0,444.0 677.0,447.0V451.0Q677.0,454.0 674.0,454.0H634.0Z"/>
-<text class="val" x="682.0" y="452.5">92.2 MiB</text>
-<path class="s1" d="M634.0,456.0H674.0Q677.0,456.0 677.0,459.0V463.0Q677.0,466.0 674.0,466.0H634.0Z"/>
-<text class="val" x="682.0" y="464.5">92.2 MiB</text>
+<path class="default" d="M634.0,432.0H672.8Q675.8,432.0 675.8,435.0V439.0Q675.8,442.0 672.8,442.0H634.0Z"/>
+<text class="val" x="680.8" y="440.5">89.5 MiB</text>
+<path class="s0" d="M634.0,444.0H672.8Q675.8,444.0 675.8,447.0V451.0Q675.8,454.0 672.8,454.0H634.0Z"/>
+<text class="val" x="680.8" y="452.5">89.6 MiB</text>
+<path class="s1" d="M634.0,456.0H672.9Q675.9,456.0 675.9,459.0V463.0Q675.9,466.0 672.9,466.0H634.0Z"/>
+<text class="val" x="680.9" y="464.5">89.8 MiB</text>
 <rect class="band" x="576.0" y="472" width="264.0" height="46" rx="4"/>
 <text class="tool me" x="580.0" y="499.5">aws3</text>
-<path class="default" d="M634.0,478.0H653.5Q656.5,478.0 656.5,481.0V485.0Q656.5,488.0 653.5,488.0H634.0Z"/>
-<text class="val me" x="661.5" y="486.5">48.3 MiB</text>
-<path class="s0" d="M634.0,490.0H647.9Q650.9,490.0 650.9,493.0V497.0Q650.9,500.0 647.9,500.0H634.0Z"/>
-<text class="val me" x="655.9" y="498.5">36.2 MiB</text>
-<path class="s1" d="M634.0,502.0H654.3Q657.3,502.0 657.3,505.0V509.0Q657.3,512.0 654.3,512.0H634.0Z"/>
-<text class="val me" x="662.3" y="510.5">49.8 MiB</text>
+<path class="default" d="M634.0,478.0H653.8Q656.8,478.0 656.8,481.0V485.0Q656.8,488.0 653.8,488.0H634.0Z"/>
+<text class="val me" x="661.8" y="486.5">48.8 MiB</text>
+<path class="s0" d="M634.0,490.0H647.7Q650.7,490.0 650.7,493.0V497.0Q650.7,500.0 647.7,500.0H634.0Z"/>
+<text class="val me" x="655.7" y="498.5">35.7 MiB</text>
+<path class="s1" d="M634.0,502.0H654.0Q657.0,502.0 657.0,505.0V509.0Q657.0,512.0 654.0,512.0H634.0Z"/>
+<text class="val me" x="662.0" y="510.5">49.3 MiB</text>
 <text class="tool" x="580.0" y="545.5">s5cmd</text>
-<path class="default" d="M634.0,524.0H671.9Q674.9,524.0 674.9,527.0V531.0Q674.9,534.0 671.9,534.0H634.0Z"/>
-<text class="val" x="679.9" y="532.5">87.6 MiB</text>
+<path class="default" d="M634.0,524.0H675.0Q678.0,524.0 678.0,527.0V531.0Q678.0,534.0 675.0,534.0H634.0Z"/>
+<text class="val" x="683.0" y="532.5">94.2 MiB</text>
 <path class="s0" d="M634.0,536.0H649.0Q652.0,536.0 652.0,539.0V543.0Q652.0,546.0 649.0,546.0H634.0Z"/>
 <text class="val" x="657.0" y="544.5">38.5 MiB</text>
-<path class="s1" d="M634.0,548.0H660.5Q663.5,548.0 663.5,551.0V555.0Q663.5,558.0 660.5,558.0H634.0Z"/>
-<text class="val" x="668.5" y="556.5">63.1 MiB</text>
+<path class="s1" d="M634.0,548.0H661.2Q664.2,548.0 664.2,551.0V555.0Q664.2,558.0 661.2,558.0H634.0Z"/>
+<text class="val" x="669.2" y="556.5">64.6 MiB</text>
 <text class="tool" x="580.0" y="591.5">s7cmd</text>
-<path class="default" d="M634.0,570.0H722.0Q725.0,570.0 725.0,573.0V577.0Q725.0,580.0 722.0,580.0H634.0Z"/>
-<text class="val" x="730.0" y="578.5">195 MiB</text>
-<path class="s0" d="M634.0,582.0H721.4Q724.4,582.0 724.4,585.0V589.0Q724.4,592.0 721.4,592.0H634.0Z"/>
-<text class="val" x="729.4" y="590.5">194 MiB</text>
-<path class="s1" d="M634.0,594.0H728.2Q731.2,594.0 731.2,597.0V601.0Q731.2,604.0 728.2,604.0H634.0Z"/>
-<text class="val" x="736.2" y="602.5">208 MiB</text>
+<path class="default" d="M634.0,570.0H721.8Q724.8,570.0 724.8,573.0V577.0Q724.8,580.0 721.8,580.0H634.0Z"/>
+<text class="val" x="729.8" y="578.5">195 MiB</text>
+<path class="s0" d="M634.0,582.0H721.1Q724.1,582.0 724.1,585.0V589.0Q724.1,592.0 721.1,592.0H634.0Z"/>
+<text class="val" x="729.1" y="590.5">193 MiB</text>
+<path class="s1" d="M634.0,594.0H727.9Q730.9,594.0 730.9,597.0V601.0Q730.9,604.0 727.9,604.0H634.0Z"/>
+<text class="val" x="735.9" y="602.5">208 MiB</text>
 <line class="axis" x1="634.0" x2="634.0" y1="426" y2="610"/>
 <text class="title" x="0" y="670">Download 1000 files of 16 KiB</text>
 <text class="sub" x="0.0" y="696">Wall time</text>
@@ -320,34 +316,34 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <text class="tick" x="198.0" y="906" text-anchor="middle">6</text>
 <text class="tick" x="204.2" y="906">s</text>
 <text class="tool" x="4.0" y="735.5">aws s3</text>
-<path class="default" d="M58.0,714.0H176.1Q179.1,714.0 179.1,717.0V721.0Q179.1,724.0 176.1,724.0H58.0Z"/>
-<text class="val" x="184.1" y="722.5">5.19 s</text>
-<path class="s0" d="M58.0,726.0H177.3Q180.3,726.0 180.3,729.0V733.0Q180.3,736.0 177.3,736.0H58.0Z"/>
-<text class="val" x="185.3" y="734.5">5.24 s</text>
-<path class="s1" d="M58.0,738.0H177.0Q180.0,738.0 180.0,741.0V745.0Q180.0,748.0 177.0,748.0H58.0Z"/>
-<text class="val" x="185.0" y="746.5">5.23 s</text>
+<path class="default" d="M58.0,714.0H178.7Q181.7,714.0 181.7,717.0V721.0Q181.7,724.0 178.7,724.0H58.0Z"/>
+<text class="val" x="186.7" y="722.5">5.30 s</text>
+<path class="s0" d="M58.0,726.0H177.1Q180.1,726.0 180.1,729.0V733.0Q180.1,736.0 177.1,736.0H58.0Z"/>
+<text class="val" x="185.1" y="734.5">5.23 s</text>
+<path class="s1" d="M58.0,738.0H176.4Q179.4,738.0 179.4,741.0V745.0Q179.4,748.0 176.4,748.0H58.0Z"/>
+<text class="val" x="184.4" y="746.5">5.20 s</text>
 <rect class="band" x="0.0" y="754" width="264.0" height="46" rx="4"/>
 <text class="tool me" x="4.0" y="781.5">aws3</text>
-<path class="default" d="M58.0,760.0H82.7Q85.7,760.0 85.7,763.0V767.0Q85.7,770.0 82.7,770.0H58.0Z"/>
-<text class="val me" x="90.7" y="768.5">1.19 s</text>
-<path class="s0" d="M58.0,772.0H167.3Q170.3,772.0 170.3,775.0V779.0Q170.3,782.0 167.3,782.0H58.0Z"/>
-<text class="val me" x="175.3" y="780.5">4.81 s</text>
-<path class="s1" d="M58.0,784.0H81.8Q84.8,784.0 84.8,787.0V791.0Q84.8,794.0 81.8,794.0H58.0Z"/>
-<text class="val me" x="89.8" y="792.5">1.15 s</text>
+<path class="default" d="M58.0,760.0H83.4Q86.4,760.0 86.4,763.0V767.0Q86.4,770.0 83.4,770.0H58.0Z"/>
+<text class="val me" x="91.4" y="768.5">1.22 s</text>
+<path class="s0" d="M58.0,772.0H176.4Q179.4,772.0 179.4,775.0V779.0Q179.4,782.0 176.4,782.0H58.0Z"/>
+<text class="val me" x="184.4" y="780.5">5.20 s</text>
+<path class="s1" d="M58.0,784.0H82.0Q85.0,784.0 85.0,787.0V791.0Q85.0,794.0 82.0,794.0H58.0Z"/>
+<text class="val me" x="90.0" y="792.5">1.16 s</text>
 <text class="tool" x="4.0" y="827.5">s5cmd</text>
-<path class="default" d="M58.0,806.0H84.2Q87.2,806.0 87.2,809.0V813.0Q87.2,816.0 84.2,816.0H58.0Z"/>
-<text class="val" x="92.2" y="814.5">1.25 s</text>
-<path class="s0" d="M58.0,818.0H176.3Q179.3,818.0 179.3,821.0V825.0Q179.3,828.0 176.3,828.0H58.0Z"/>
-<text class="val" x="184.3" y="826.5">5.20 s</text>
-<path class="s1" d="M58.0,830.0H84.6Q87.6,830.0 87.6,833.0V837.0Q87.6,840.0 84.6,840.0H58.0Z"/>
-<text class="val" x="92.6" y="838.5">1.27 s</text>
+<path class="default" d="M58.0,806.0H82.9Q85.9,806.0 85.9,809.0V813.0Q85.9,816.0 82.9,816.0H58.0Z"/>
+<text class="val" x="90.9" y="814.5">1.19 s</text>
+<path class="s0" d="M58.0,818.0H179.1Q182.1,818.0 182.1,821.0V825.0Q182.1,828.0 179.1,828.0H58.0Z"/>
+<text class="val" x="187.1" y="826.5">5.32 s</text>
+<path class="s1" d="M58.0,830.0H85.5Q88.5,830.0 88.5,833.0V837.0Q88.5,840.0 85.5,840.0H58.0Z"/>
+<text class="val" x="93.5" y="838.5">1.31 s</text>
 <text class="tool" x="4.0" y="873.5">s7cmd</text>
-<path class="default" d="M58.0,852.0H152.2Q155.2,852.0 155.2,855.0V859.0Q155.2,862.0 152.2,862.0H58.0Z"/>
-<text class="val" x="160.2" y="860.5">4.17 s</text>
-<path class="s0" d="M58.0,864.0H176.2Q179.2,864.0 179.2,867.0V871.0Q179.2,874.0 176.2,874.0H58.0Z"/>
-<text class="val" x="184.2" y="872.5">5.20 s</text>
-<path class="s1" d="M58.0,876.0H106.6Q109.6,876.0 109.6,879.0V883.0Q109.6,886.0 106.6,886.0H58.0Z"/>
-<text class="val" x="114.6" y="884.5">2.21 s</text>
+<path class="default" d="M58.0,852.0H150.8Q153.8,852.0 153.8,855.0V859.0Q153.8,862.0 150.8,862.0H58.0Z"/>
+<text class="val" x="158.8" y="860.5">4.10 s</text>
+<path class="s0" d="M58.0,864.0H179.4Q182.4,864.0 182.4,867.0V871.0Q182.4,874.0 179.4,874.0H58.0Z"/>
+<text class="val" x="187.4" y="872.5">5.33 s</text>
+<path class="s1" d="M58.0,876.0H106.2Q109.2,876.0 109.2,879.0V883.0Q109.2,886.0 106.2,886.0H58.0Z"/>
+<text class="val" x="114.2" y="884.5">2.20 s</text>
 <line class="axis" x1="58.0" x2="58.0" y1="708" y2="892"/>
 <text class="sub" x="288.0" y="696">CPU time</text>
 <line class="grid" x1="346.0" x2="346.0" y1="708" y2="892"/>
@@ -360,34 +356,34 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <text class="tick" x="486.0" y="906" text-anchor="middle">3</text>
 <text class="tick" x="492.1" y="906">s</text>
 <text class="tool" x="292.0" y="735.5">aws s3</text>
-<path class="default" d="M346.0,714.0H462.6Q465.6,714.0 465.6,717.0V721.0Q465.6,724.0 462.6,724.0H346.0Z"/>
-<text class="val" x="470.6" y="722.5">2.56 s</text>
-<path class="s0" d="M346.0,726.0H464.7Q467.7,726.0 467.7,729.0V733.0Q467.7,736.0 464.7,736.0H346.0Z"/>
-<text class="val" x="472.7" y="734.5">2.61 s</text>
-<path class="s1" d="M346.0,738.0H462.3Q465.3,738.0 465.3,741.0V745.0Q465.3,748.0 462.3,748.0H346.0Z"/>
-<text class="val" x="470.3" y="746.5">2.56 s</text>
+<path class="default" d="M346.0,714.0H467.9Q470.9,714.0 470.9,717.0V721.0Q470.9,724.0 467.9,724.0H346.0Z"/>
+<text class="val" x="475.9" y="722.5">2.68 s</text>
+<path class="s0" d="M346.0,726.0H466.0Q469.0,726.0 469.0,729.0V733.0Q469.0,736.0 466.0,736.0H346.0Z"/>
+<text class="val" x="474.0" y="734.5">2.64 s</text>
+<path class="s1" d="M346.0,738.0H465.5Q468.5,738.0 468.5,741.0V745.0Q468.5,748.0 465.5,748.0H346.0Z"/>
+<text class="val" x="473.5" y="746.5">2.63 s</text>
 <rect class="band" x="288.0" y="754" width="264.0" height="46" rx="4"/>
 <text class="tool me" x="292.0" y="781.5">aws3</text>
-<path class="default" d="M346.0,760.0H398.6Q401.6,760.0 401.6,763.0V767.0Q401.6,770.0 398.6,770.0H346.0Z"/>
-<text class="val me" x="406.6" y="768.5">1.19 s</text>
-<path class="s0" d="M346.0,772.0H396.6Q399.6,772.0 399.6,775.0V779.0Q399.6,782.0 396.6,782.0H346.0Z"/>
-<text class="val me" x="404.6" y="780.5">1.15 s</text>
-<path class="s1" d="M346.0,784.0H399.5Q402.5,784.0 402.5,787.0V791.0Q402.5,794.0 399.5,794.0H346.0Z"/>
-<text class="val me" x="407.5" y="792.5">1.21 s</text>
+<path class="default" d="M346.0,760.0H399.8Q402.8,760.0 402.8,763.0V767.0Q402.8,770.0 399.8,770.0H346.0Z"/>
+<text class="val me" x="407.8" y="768.5">1.22 s</text>
+<path class="s0" d="M346.0,772.0H402.3Q405.3,772.0 405.3,775.0V779.0Q405.3,782.0 402.3,782.0H346.0Z"/>
+<text class="val me" x="410.3" y="780.5">1.27 s</text>
+<path class="s1" d="M346.0,784.0H401.8Q404.8,784.0 404.8,787.0V791.0Q404.8,794.0 401.8,794.0H346.0Z"/>
+<text class="val me" x="409.8" y="792.5">1.26 s</text>
 <text class="tool" x="292.0" y="827.5">s5cmd</text>
-<path class="default" d="M346.0,806.0H392.0Q395.0,806.0 395.0,809.0V813.0Q395.0,816.0 392.0,816.0H346.0Z"/>
-<text class="val" x="400.0" y="814.5">1.05 s</text>
-<path class="s0" d="M346.0,818.0H425.0Q428.0,818.0 428.0,821.0V825.0Q428.0,828.0 425.0,828.0H346.0Z"/>
-<text class="val" x="433.0" y="826.5">1.76 s</text>
-<path class="s1" d="M346.0,830.0H395.9Q398.9,830.0 398.9,833.0V837.0Q398.9,840.0 395.9,840.0H346.0Z"/>
-<text class="val" x="403.9" y="838.5">1.13 s</text>
+<path class="default" d="M346.0,806.0H396.1Q399.1,806.0 399.1,809.0V813.0Q399.1,816.0 396.1,816.0H346.0Z"/>
+<text class="val" x="404.1" y="814.5">1.14 s</text>
+<path class="s0" d="M346.0,818.0H439.4Q442.4,818.0 442.4,821.0V825.0Q442.4,828.0 439.4,828.0H346.0Z"/>
+<text class="val" x="447.4" y="826.5">2.07 s</text>
+<path class="s1" d="M346.0,830.0H396.6Q399.6,830.0 399.6,833.0V837.0Q399.6,840.0 396.6,840.0H346.0Z"/>
+<text class="val" x="404.6" y="838.5">1.15 s</text>
 <text class="tool" x="292.0" y="873.5">s7cmd</text>
-<path class="default" d="M346.0,852.0H419.8Q422.8,852.0 422.8,855.0V859.0Q422.8,862.0 419.8,862.0H346.0Z"/>
-<text class="val" x="427.8" y="860.5">1.65 s</text>
-<path class="s0" d="M346.0,864.0H428.5Q431.5,864.0 431.5,867.0V871.0Q431.5,874.0 428.5,874.0H346.0Z"/>
-<text class="val" x="436.5" y="872.5">1.83 s</text>
-<path class="s1" d="M346.0,876.0H420.7Q423.7,876.0 423.7,879.0V883.0Q423.7,886.0 420.7,886.0H346.0Z"/>
-<text class="val" x="428.7" y="884.5">1.67 s</text>
+<path class="default" d="M346.0,852.0H424.3Q427.3,852.0 427.3,855.0V859.0Q427.3,862.0 424.3,862.0H346.0Z"/>
+<text class="val" x="432.3" y="860.5">1.74 s</text>
+<path class="s0" d="M346.0,864.0H438.0Q441.0,864.0 441.0,867.0V871.0Q441.0,874.0 438.0,874.0H346.0Z"/>
+<text class="val" x="446.0" y="872.5">2.03 s</text>
+<path class="s1" d="M346.0,876.0H417.2Q420.2,876.0 420.2,879.0V883.0Q420.2,886.0 417.2,886.0H346.0Z"/>
+<text class="val" x="425.2" y="884.5">1.59 s</text>
 <line class="axis" x1="346.0" x2="346.0" y1="708" y2="892"/>
 <text class="sub" x="576.0" y="696">Memory</text>
 <line class="grid" x1="634.0" x2="634.0" y1="708" y2="892"/>
@@ -400,117 +396,121 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <text class="tick" x="774.0" y="906" text-anchor="middle">300</text>
 <text class="tick" x="786.5" y="906">MiB</text>
 <text class="tool" x="580.0" y="735.5">aws s3</text>
-<path class="default" d="M634.0,714.0H675.6Q678.6,714.0 678.6,717.0V721.0Q678.6,724.0 675.6,724.0H634.0Z"/>
-<text class="val" x="683.6" y="722.5">95.5 MiB</text>
-<path class="s0" d="M634.0,726.0H675.6Q678.6,726.0 678.6,729.0V733.0Q678.6,736.0 675.6,736.0H634.0Z"/>
-<text class="val" x="683.6" y="734.5">95.7 MiB</text>
-<path class="s1" d="M634.0,738.0H675.6Q678.6,738.0 678.6,741.0V745.0Q678.6,748.0 675.6,748.0H634.0Z"/>
-<text class="val" x="683.6" y="746.5">95.6 MiB</text>
+<path class="default" d="M634.0,714.0H674.5Q677.5,714.0 677.5,717.0V721.0Q677.5,724.0 674.5,724.0H634.0Z"/>
+<text class="val" x="682.5" y="722.5">93.2 MiB</text>
+<path class="s0" d="M634.0,726.0H674.4Q677.4,726.0 677.4,729.0V733.0Q677.4,736.0 674.4,736.0H634.0Z"/>
+<text class="val" x="682.4" y="734.5">93.1 MiB</text>
+<path class="s1" d="M634.0,738.0H674.5Q677.5,738.0 677.5,741.0V745.0Q677.5,748.0 674.5,748.0H634.0Z"/>
+<text class="val" x="682.5" y="746.5">93.3 MiB</text>
 <rect class="band" x="576.0" y="754" width="264.0" height="46" rx="4"/>
 <text class="tool me" x="580.0" y="781.5">aws3</text>
-<path class="default" d="M634.0,760.0H652.6Q655.6,760.0 655.6,763.0V767.0Q655.6,770.0 652.6,770.0H634.0Z"/>
-<text class="val me" x="660.6" y="768.5">46.3 MiB</text>
-<path class="s0" d="M634.0,772.0H647.3Q650.3,772.0 650.3,775.0V779.0Q650.3,782.0 647.3,782.0H634.0Z"/>
-<text class="val me" x="655.3" y="780.5">34.8 MiB</text>
-<path class="s1" d="M634.0,784.0H653.2Q656.2,784.0 656.2,787.0V791.0Q656.2,794.0 653.2,794.0H634.0Z"/>
-<text class="val me" x="661.2" y="792.5">47.7 MiB</text>
+<path class="default" d="M634.0,760.0H653.0Q656.0,760.0 656.0,763.0V767.0Q656.0,770.0 653.0,770.0H634.0Z"/>
+<text class="val me" x="661.0" y="768.5">47.1 MiB</text>
+<path class="s0" d="M634.0,772.0H647.1Q650.1,772.0 650.1,775.0V779.0Q650.1,782.0 647.1,782.0H634.0Z"/>
+<text class="val me" x="655.1" y="780.5">34.5 MiB</text>
+<path class="s1" d="M634.0,784.0H652.7Q655.7,784.0 655.7,787.0V791.0Q655.7,794.0 652.7,794.0H634.0Z"/>
+<text class="val me" x="660.7" y="792.5">46.4 MiB</text>
 <text class="tool" x="580.0" y="827.5">s5cmd</text>
-<path class="default" d="M634.0,806.0H676.0Q679.0,806.0 679.0,809.0V813.0Q679.0,816.0 676.0,816.0H634.0Z"/>
-<text class="val" x="684.0" y="814.5">96.4 MiB</text>
-<path class="s0" d="M634.0,818.0H651.3Q654.3,818.0 654.3,821.0V825.0Q654.3,828.0 651.3,828.0H634.0Z"/>
-<text class="val" x="659.3" y="826.5">43.5 MiB</text>
-<path class="s1" d="M634.0,830.0H667.1Q670.1,830.0 670.1,833.0V837.0Q670.1,840.0 667.1,840.0H634.0Z"/>
-<text class="val" x="675.1" y="838.5">77.3 MiB</text>
+<path class="default" d="M634.0,806.0H676.8Q679.8,806.0 679.8,809.0V813.0Q679.8,816.0 676.8,816.0H634.0Z"/>
+<text class="val" x="684.8" y="814.5">98.2 MiB</text>
+<path class="s0" d="M634.0,818.0H651.5Q654.5,818.0 654.5,821.0V825.0Q654.5,828.0 651.5,828.0H634.0Z"/>
+<text class="val" x="659.5" y="826.5">43.8 MiB</text>
+<path class="s1" d="M634.0,830.0H667.7Q670.7,830.0 670.7,833.0V837.0Q670.7,840.0 667.7,840.0H634.0Z"/>
+<text class="val" x="675.7" y="838.5">78.6 MiB</text>
 <text class="tool" x="580.0" y="873.5">s7cmd</text>
-<path class="default" d="M634.0,852.0H722.6Q725.6,852.0 725.6,855.0V859.0Q725.6,862.0 722.6,862.0H634.0Z"/>
-<text class="val" x="730.6" y="860.5">196 MiB</text>
-<path class="s0" d="M634.0,864.0H721.7Q724.7,864.0 724.7,867.0V871.0Q724.7,874.0 721.7,874.0H634.0Z"/>
-<text class="val" x="729.7" y="872.5">194 MiB</text>
-<path class="s1" d="M634.0,876.0H729.2Q732.2,876.0 732.2,879.0V883.0Q732.2,886.0 729.2,886.0H634.0Z"/>
-<text class="val" x="737.2" y="884.5">210 MiB</text>
+<path class="default" d="M634.0,852.0H722.5Q725.5,852.0 725.5,855.0V859.0Q725.5,862.0 722.5,862.0H634.0Z"/>
+<text class="val" x="730.5" y="860.5">196 MiB</text>
+<path class="s0" d="M634.0,864.0H721.5Q724.5,864.0 724.5,867.0V871.0Q724.5,874.0 721.5,874.0H634.0Z"/>
+<text class="val" x="729.5" y="872.5">194 MiB</text>
+<path class="s1" d="M634.0,876.0H728.9Q731.9,876.0 731.9,879.0V883.0Q731.9,886.0 728.9,886.0H634.0Z"/>
+<text class="val" x="736.9" y="884.5">210 MiB</text>
 <line class="axis" x1="634.0" x2="634.0" y1="708" y2="892"/>
 <text class="title" x="0" y="952">Upload a file of 256 MiB</text>
 <text class="sub" x="0.0" y="978">Wall time</text>
 <line class="grid" x1="58.0" x2="58.0" y1="990" y2="1174"/>
 <text class="tick" x="58.0" y="1188" text-anchor="middle">0</text>
-<line class="grid" x1="93.0" x2="93.0" y1="990" y2="1174"/>
-<text class="tick" x="93.0" y="1188" text-anchor="middle">1</text>
-<line class="grid" x1="128.0" x2="128.0" y1="990" y2="1174"/>
-<text class="tick" x="128.0" y="1188" text-anchor="middle">2</text>
-<line class="grid" x1="163.0" x2="163.0" y1="990" y2="1174"/>
-<text class="tick" x="163.0" y="1188" text-anchor="middle">3</text>
+<line class="grid" x1="86.0" x2="86.0" y1="990" y2="1174"/>
+<text class="tick" x="86.0" y="1188" text-anchor="middle">1</text>
+<line class="grid" x1="114.0" x2="114.0" y1="990" y2="1174"/>
+<text class="tick" x="114.0" y="1188" text-anchor="middle">2</text>
+<line class="grid" x1="142.0" x2="142.0" y1="990" y2="1174"/>
+<text class="tick" x="142.0" y="1188" text-anchor="middle">3</text>
+<line class="grid" x1="170.0" x2="170.0" y1="990" y2="1174"/>
+<text class="tick" x="170.0" y="1188" text-anchor="middle">4</text>
 <line class="grid" x1="198.0" x2="198.0" y1="990" y2="1174"/>
-<text class="tick" x="198.0" y="1188" text-anchor="middle">4</text>
+<text class="tick" x="198.0" y="1188" text-anchor="middle">5</text>
 <text class="tick" x="204.2" y="1188">s</text>
 <text class="tool" x="4.0" y="1017.5">aws s3</text>
-<path class="default" d="M58.0,996.0H163.5Q166.5,996.0 166.5,999.0V1003.0Q166.5,1006.0 163.5,1006.0H58.0Z"/>
-<text class="val" x="171.5" y="1004.5">3.10 s</text>
-<path class="s0" d="M58.0,1008.0H170.0Q173.0,1008.0 173.0,1011.0V1015.0Q173.0,1018.0 170.0,1018.0H58.0Z"/>
-<text class="val" x="178.0" y="1016.5">3.29 s</text>
-<path class="s1" d="M58.0,1020.0H177.3Q180.3,1020.0 180.3,1023.0V1027.0Q180.3,1030.0 177.3,1030.0H58.0Z"/>
-<text class="val" x="185.3" y="1028.5">3.49 s</text>
+<path class="default" d="M58.0,996.0H165.1Q168.1,996.0 168.1,999.0V1003.0Q168.1,1006.0 165.1,1006.0H58.0Z"/>
+<text class="val" x="173.1" y="1004.5">3.93 s</text>
+<path class="s0" d="M58.0,1008.0H165.8Q168.8,1008.0 168.8,1011.0V1015.0Q168.8,1018.0 165.8,1018.0H58.0Z"/>
+<text class="val" x="173.8" y="1016.5">3.96 s</text>
+<path class="s1" d="M58.0,1020.0H161.7Q164.7,1020.0 164.7,1023.0V1027.0Q164.7,1030.0 161.7,1030.0H58.0Z"/>
+<text class="val" x="169.7" y="1028.5">3.81 s</text>
 <rect class="band" x="0.0" y="1036" width="264.0" height="46" rx="4"/>
 <text class="tool me" x="4.0" y="1063.5">aws3</text>
-<path class="default" d="M58.0,1042.0H150.5Q153.5,1042.0 153.5,1045.0V1049.0Q153.5,1052.0 150.5,1052.0H58.0Z"/>
-<text class="val me" x="158.5" y="1050.5">2.73 s</text>
-<path class="s0" d="M58.0,1054.0H147.0Q150.0,1054.0 150.0,1057.0V1061.0Q150.0,1064.0 147.0,1064.0H58.0Z"/>
-<text class="val me" x="155.0" y="1062.5">2.63 s</text>
-<path class="s1" d="M58.0,1066.0H177.6Q180.6,1066.0 180.6,1069.0V1073.0Q180.6,1076.0 177.6,1076.0H58.0Z"/>
-<text class="val me" x="185.6" y="1074.5">3.50 s</text>
+<path class="default" d="M58.0,1042.0H154.2Q157.2,1042.0 157.2,1045.0V1049.0Q157.2,1052.0 154.2,1052.0H58.0Z"/>
+<text class="val me" x="162.2" y="1050.5">3.54 s</text>
+<path class="s0" d="M58.0,1054.0H156.9Q159.9,1054.0 159.9,1057.0V1061.0Q159.9,1064.0 156.9,1064.0H58.0Z"/>
+<text class="val me" x="164.9" y="1062.5">3.64 s</text>
+<path class="s1" d="M58.0,1066.0H169.2Q172.2,1066.0 172.2,1069.0V1073.0Q172.2,1076.0 169.2,1076.0H58.0Z"/>
+<text class="val me" x="177.2" y="1074.5">4.08 s</text>
 <text class="tool" x="4.0" y="1109.5">s5cmd</text>
-<path class="default" d="M58.0,1088.0H147.5Q150.5,1088.0 150.5,1091.0V1095.0Q150.5,1098.0 147.5,1098.0H58.0Z"/>
-<text class="val" x="155.5" y="1096.5">2.64 s</text>
-<path class="s0" d="M58.0,1100.0H147.7Q150.7,1100.0 150.7,1103.0V1107.0Q150.7,1110.0 147.7,1110.0H58.0Z"/>
-<text class="val" x="155.7" y="1108.5">2.65 s</text>
-<path class="s1" d="M58.0,1112.0H175.8Q178.8,1112.0 178.8,1115.0V1119.0Q178.8,1122.0 175.8,1122.0H58.0Z"/>
-<text class="val" x="183.8" y="1120.5">3.45 s</text>
+<path class="default" d="M58.0,1088.0H154.7Q157.7,1088.0 157.7,1091.0V1095.0Q157.7,1098.0 154.7,1098.0H58.0Z"/>
+<text class="val" x="162.7" y="1096.5">3.56 s</text>
+<path class="s0" d="M58.0,1100.0H170.3Q173.3,1100.0 173.3,1103.0V1107.0Q173.3,1110.0 170.3,1110.0H58.0Z"/>
+<text class="val" x="178.3" y="1108.5">4.12 s</text>
+<path class="s1" d="M58.0,1112.0H179.3Q182.3,1112.0 182.3,1115.0V1119.0Q182.3,1122.0 179.3,1122.0H58.0Z"/>
+<text class="val" x="187.3" y="1120.5">4.44 s</text>
 <text class="tool" x="4.0" y="1155.5">s7cmd</text>
-<path class="default" d="M58.0,1134.0H162.9Q165.9,1134.0 165.9,1137.0V1141.0Q165.9,1144.0 162.9,1144.0H58.0Z"/>
-<text class="val" x="170.9" y="1142.5">3.08 s</text>
-<path class="s0" d="M58.0,1146.0H159.0Q162.0,1146.0 162.0,1149.0V1153.0Q162.0,1156.0 159.0,1156.0H58.0Z"/>
-<text class="val" x="167.0" y="1154.5">2.97 s</text>
-<path class="s1" d="M58.0,1158.0H183.6Q186.6,1158.0 186.6,1161.0V1165.0Q186.6,1168.0 183.6,1168.0H58.0Z"/>
-<text class="val" x="191.6" y="1166.5">3.67 s</text>
+<path class="default" d="M58.0,1134.0H163.9Q166.9,1134.0 166.9,1137.0V1141.0Q166.9,1144.0 163.9,1144.0H58.0Z"/>
+<text class="val" x="171.9" y="1142.5">3.89 s</text>
+<path class="s0" d="M58.0,1146.0H161.3Q164.3,1146.0 164.3,1149.0V1153.0Q164.3,1156.0 161.3,1156.0H58.0Z"/>
+<text class="val" x="169.3" y="1154.5">3.80 s</text>
+<path class="s1" d="M58.0,1158.0H166.4Q169.4,1158.0 169.4,1161.0V1165.0Q169.4,1168.0 166.4,1168.0H58.0Z"/>
+<text class="val" x="174.4" y="1166.5">3.98 s</text>
 <line class="axis" x1="58.0" x2="58.0" y1="990" y2="1174"/>
 <text class="sub" x="288.0" y="978">CPU time</text>
 <line class="grid" x1="346.0" x2="346.0" y1="990" y2="1174"/>
 <text class="tick" x="346.0" y="1188" text-anchor="middle">0</text>
-<line class="grid" x1="392.7" x2="392.7" y1="990" y2="1174"/>
-<text class="tick" x="392.7" y="1188" text-anchor="middle">0.5</text>
-<line class="grid" x1="439.3" x2="439.3" y1="990" y2="1174"/>
-<text class="tick" x="439.3" y="1188" text-anchor="middle">1</text>
+<line class="grid" x1="381.0" x2="381.0" y1="990" y2="1174"/>
+<text class="tick" x="381.0" y="1188" text-anchor="middle">0.5</text>
+<line class="grid" x1="416.0" x2="416.0" y1="990" y2="1174"/>
+<text class="tick" x="416.0" y="1188" text-anchor="middle">1</text>
+<line class="grid" x1="451.0" x2="451.0" y1="990" y2="1174"/>
+<text class="tick" x="451.0" y="1188" text-anchor="middle">1.5</text>
 <line class="grid" x1="486.0" x2="486.0" y1="990" y2="1174"/>
-<text class="tick" x="486.0" y="1188" text-anchor="middle">1.5</text>
-<text class="tick" x="498.4" y="1188">s</text>
+<text class="tick" x="486.0" y="1188" text-anchor="middle">2</text>
+<text class="tick" x="492.1" y="1188">s</text>
 <text class="tool" x="292.0" y="1017.5">aws s3</text>
-<path class="default" d="M346.0,996.0H452.4Q455.4,996.0 455.4,999.0V1003.0Q455.4,1006.0 452.4,1006.0H346.0Z"/>
-<text class="val" x="460.4" y="1004.5">1.17 s</text>
-<path class="s0" d="M346.0,1008.0H460.3Q463.3,1008.0 463.3,1011.0V1015.0Q463.3,1018.0 460.3,1018.0H346.0Z"/>
-<text class="val" x="468.3" y="1016.5">1.26 s</text>
-<path class="s1" d="M346.0,1020.0H465.7Q468.7,1020.0 468.7,1023.0V1027.0Q468.7,1030.0 465.7,1030.0H346.0Z"/>
-<text class="val" x="473.7" y="1028.5">1.31 s</text>
+<path class="default" d="M346.0,996.0H447.7Q450.7,996.0 450.7,999.0V1003.0Q450.7,1006.0 447.7,1006.0H346.0Z"/>
+<text class="val" x="455.7" y="1004.5">1.50 s</text>
+<path class="s0" d="M346.0,1008.0H447.7Q450.7,1008.0 450.7,1011.0V1015.0Q450.7,1018.0 447.7,1018.0H346.0Z"/>
+<text class="val" x="455.7" y="1016.5">1.50 s</text>
+<path class="s1" d="M346.0,1020.0H445.3Q448.3,1020.0 448.3,1023.0V1027.0Q448.3,1030.0 445.3,1030.0H346.0Z"/>
+<text class="val" x="453.3" y="1028.5">1.46 s</text>
 <rect class="band" x="288.0" y="1036" width="264.0" height="46" rx="4"/>
 <text class="tool me" x="292.0" y="1063.5">aws3</text>
-<path class="default" d="M346.0,1042.0H408.4Q411.4,1042.0 411.4,1045.0V1049.0Q411.4,1052.0 408.4,1052.0H346.0Z"/>
-<text class="val me" x="416.4" y="1050.5">0.70 s</text>
-<path class="s0" d="M346.0,1054.0H416.8Q419.8,1054.0 419.8,1057.0V1061.0Q419.8,1064.0 416.8,1064.0H346.0Z"/>
-<text class="val me" x="424.8" y="1062.5">0.79 s</text>
-<path class="s1" d="M346.0,1066.0H437.6Q440.6,1066.0 440.6,1069.0V1073.0Q440.6,1076.0 437.6,1076.0H346.0Z"/>
-<text class="val me" x="445.6" y="1074.5">1.01 s</text>
+<path class="default" d="M346.0,1042.0H399.0Q402.0,1042.0 402.0,1045.0V1049.0Q402.0,1052.0 399.0,1052.0H346.0Z"/>
+<text class="val me" x="407.0" y="1050.5">0.80 s</text>
+<path class="s0" d="M346.0,1054.0H404.1Q407.1,1054.0 407.1,1057.0V1061.0Q407.1,1064.0 404.1,1064.0H346.0Z"/>
+<text class="val me" x="412.1" y="1062.5">0.87 s</text>
+<path class="s1" d="M346.0,1066.0H422.6Q425.6,1066.0 425.6,1069.0V1073.0Q425.6,1076.0 422.6,1076.0H346.0Z"/>
+<text class="val me" x="430.6" y="1074.5">1.14 s</text>
 <text class="tool" x="292.0" y="1109.5">s5cmd</text>
-<path class="default" d="M346.0,1088.0H440.9Q443.9,1088.0 443.9,1091.0V1095.0Q443.9,1098.0 440.9,1098.0H346.0Z"/>
-<text class="val" x="448.9" y="1096.5">1.05 s</text>
-<path class="s0" d="M346.0,1100.0H449.6Q452.6,1100.0 452.6,1103.0V1107.0Q452.6,1110.0 449.6,1110.0H346.0Z"/>
-<text class="val" x="457.6" y="1108.5">1.14 s</text>
-<path class="s1" d="M346.0,1112.0H473.6Q476.6,1112.0 476.6,1115.0V1119.0Q476.6,1122.0 473.6,1122.0H346.0Z"/>
-<text class="val" x="481.6" y="1120.5">1.40 s</text>
+<path class="default" d="M346.0,1088.0H423.5Q426.5,1088.0 426.5,1091.0V1095.0Q426.5,1098.0 423.5,1098.0H346.0Z"/>
+<text class="val" x="431.5" y="1096.5">1.15 s</text>
+<path class="s0" d="M346.0,1100.0H436.9Q439.9,1100.0 439.9,1103.0V1107.0Q439.9,1110.0 436.9,1110.0H346.0Z"/>
+<text class="val" x="444.9" y="1108.5">1.34 s</text>
+<path class="s1" d="M346.0,1112.0H458.2Q461.2,1112.0 461.2,1115.0V1119.0Q461.2,1122.0 458.2,1122.0H346.0Z"/>
+<text class="val" x="466.2" y="1120.5">1.65 s</text>
 <text class="tool" x="292.0" y="1155.5">s7cmd</text>
-<path class="default" d="M346.0,1134.0H447.5Q450.5,1134.0 450.5,1137.0V1141.0Q450.5,1144.0 447.5,1144.0H346.0Z"/>
-<text class="val" x="455.5" y="1142.5">1.12 s</text>
-<path class="s0" d="M346.0,1146.0H451.1Q454.1,1146.0 454.1,1149.0V1153.0Q454.1,1156.0 451.1,1156.0H346.0Z"/>
-<text class="val" x="459.1" y="1154.5">1.16 s</text>
-<path class="s1" d="M346.0,1158.0H458.2Q461.2,1158.0 461.2,1161.0V1165.0Q461.2,1168.0 458.2,1168.0H346.0Z"/>
-<text class="val" x="466.2" y="1166.5">1.23 s</text>
+<path class="default" d="M346.0,1134.0H434.8Q437.8,1134.0 437.8,1137.0V1141.0Q437.8,1144.0 434.8,1144.0H346.0Z"/>
+<text class="val" x="442.8" y="1142.5">1.31 s</text>
+<path class="s0" d="M346.0,1146.0H433.1Q436.1,1146.0 436.1,1149.0V1153.0Q436.1,1156.0 433.1,1156.0H346.0Z"/>
+<text class="val" x="441.1" y="1154.5">1.29 s</text>
+<path class="s1" d="M346.0,1158.0H453.4Q456.4,1158.0 456.4,1161.0V1165.0Q456.4,1168.0 453.4,1168.0H346.0Z"/>
+<text class="val" x="461.4" y="1166.5">1.58 s</text>
 <line class="axis" x1="346.0" x2="346.0" y1="990" y2="1174"/>
 <text class="sub" x="576.0" y="978">Memory</text>
 <line class="grid" x1="634.0" x2="634.0" y1="990" y2="1174"/>
@@ -523,119 +523,119 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <text class="tick" x="774.0" y="1188" text-anchor="middle">600</text>
 <text class="tick" x="786.5" y="1188">MiB</text>
 <text class="tool" x="580.0" y="1017.5">aws s3</text>
-<path class="default" d="M634.0,996.0H688.6Q691.6,996.0 691.6,999.0V1003.0Q691.6,1006.0 688.6,1006.0H634.0Z"/>
-<text class="val" x="696.6" y="1004.5">247 MiB</text>
-<path class="s0" d="M634.0,1008.0H687.9Q690.9,1008.0 690.9,1011.0V1015.0Q690.9,1018.0 687.9,1018.0H634.0Z"/>
-<text class="val" x="695.9" y="1016.5">244 MiB</text>
-<path class="s1" d="M634.0,1020.0H687.3Q690.3,1020.0 690.3,1023.0V1027.0Q690.3,1030.0 687.3,1030.0H634.0Z"/>
-<text class="val" x="695.3" y="1028.5">241 MiB</text>
+<path class="default" d="M634.0,996.0H688.5Q691.5,996.0 691.5,999.0V1003.0Q691.5,1006.0 688.5,1006.0H634.0Z"/>
+<text class="val" x="696.5" y="1004.5">247 MiB</text>
+<path class="s0" d="M634.0,1008.0H687.3Q690.3,1008.0 690.3,1011.0V1015.0Q690.3,1018.0 687.3,1018.0H634.0Z"/>
+<text class="val" x="695.3" y="1016.5">241 MiB</text>
+<path class="s1" d="M634.0,1020.0H687.9Q690.9,1020.0 690.9,1023.0V1027.0Q690.9,1030.0 687.9,1030.0H634.0Z"/>
+<text class="val" x="695.9" y="1028.5">244 MiB</text>
 <rect class="band" x="576.0" y="1036" width="264.0" height="46" rx="4"/>
 <text class="tool me" x="580.0" y="1063.5">aws3</text>
-<path class="default" d="M634.0,1042.0H641.3Q644.3,1042.0 644.3,1045.0V1049.0Q644.3,1052.0 641.3,1052.0H634.0Z"/>
-<text class="val me" x="649.3" y="1050.5">44.0 MiB</text>
-<path class="s0" d="M634.0,1054.0H640.7Q643.7,1054.0 643.7,1057.0V1061.0Q643.7,1064.0 640.7,1064.0H634.0Z"/>
-<text class="val me" x="648.7" y="1062.5">41.7 MiB</text>
-<path class="s1" d="M634.0,1066.0H648.3Q651.3,1066.0 651.3,1069.0V1073.0Q651.3,1076.0 648.3,1076.0H634.0Z"/>
-<text class="val me" x="656.3" y="1074.5">74.2 MiB</text>
+<path class="default" d="M634.0,1042.0H641.0Q644.0,1042.0 644.0,1045.0V1049.0Q644.0,1052.0 641.0,1052.0H634.0Z"/>
+<text class="val me" x="649.0" y="1050.5">42.9 MiB</text>
+<path class="s0" d="M634.0,1054.0H640.2Q643.2,1054.0 643.2,1057.0V1061.0Q643.2,1064.0 640.2,1064.0H634.0Z"/>
+<text class="val me" x="648.2" y="1062.5">39.6 MiB</text>
+<path class="s1" d="M634.0,1066.0H650.7Q653.7,1066.0 653.7,1069.0V1073.0Q653.7,1076.0 650.7,1076.0H634.0Z"/>
+<text class="val me" x="658.7" y="1074.5">84.3 MiB</text>
 <text class="tool" x="580.0" y="1109.5">s5cmd</text>
-<path class="default" d="M634.0,1088.0H638.3Q641.3,1088.0 641.3,1091.0V1095.0Q641.3,1098.0 638.3,1098.0H634.0Z"/>
-<text class="val" x="646.3" y="1096.5">31.3 MiB</text>
+<path class="default" d="M634.0,1088.0H638.2Q641.2,1088.0 641.2,1091.0V1095.0Q641.2,1098.0 638.2,1098.0H634.0Z"/>
+<text class="val" x="646.2" y="1096.5">30.7 MiB</text>
 <path class="s0" d="M634.0,1100.0H639.1Q642.1,1100.0 642.1,1103.0V1107.0Q642.1,1110.0 639.1,1110.0H634.0Z"/>
 <text class="val" x="647.1" y="1108.5">34.6 MiB</text>
 <path class="s1" d="M634.0,1112.0H639.8Q642.8,1112.0 642.8,1115.0V1119.0Q642.8,1122.0 639.8,1122.0H634.0Z"/>
-<text class="val" x="647.8" y="1120.5">37.9 MiB</text>
+<text class="val" x="647.8" y="1120.5">37.8 MiB</text>
 <text class="tool" x="580.0" y="1155.5">s7cmd</text>
-<path class="default" d="M634.0,1134.0H687.1Q690.1,1134.0 690.1,1137.0V1141.0Q690.1,1144.0 687.1,1144.0H634.0Z"/>
-<text class="val" x="695.1" y="1142.5">241 MiB</text>
-<path class="s0" d="M634.0,1146.0H675.8Q678.8,1146.0 678.8,1149.0V1153.0Q678.8,1156.0 675.8,1156.0H634.0Z"/>
-<text class="val" x="683.8" y="1154.5">192 MiB</text>
-<path class="s1" d="M634.0,1158.0H746.2Q749.2,1158.0 749.2,1161.0V1165.0Q749.2,1168.0 746.2,1168.0H634.0Z"/>
-<text class="val" x="754.2" y="1166.5">494 MiB</text>
+<path class="default" d="M634.0,1134.0H688.1Q691.1,1134.0 691.1,1137.0V1141.0Q691.1,1144.0 688.1,1144.0H634.0Z"/>
+<text class="val" x="696.1" y="1142.5">245 MiB</text>
+<path class="s0" d="M634.0,1146.0H676.3Q679.3,1146.0 679.3,1149.0V1153.0Q679.3,1156.0 676.3,1156.0H634.0Z"/>
+<text class="val" x="684.3" y="1154.5">194 MiB</text>
+<path class="s1" d="M634.0,1158.0H744.1Q747.1,1158.0 747.1,1161.0V1165.0Q747.1,1168.0 744.1,1168.0H634.0Z"/>
+<text class="val" x="752.1" y="1166.5">485 MiB</text>
 <line class="axis" x1="634.0" x2="634.0" y1="990" y2="1174"/>
 <text class="title" x="0" y="1234">Download a file of 256 MiB</text>
 <text class="sub" x="0.0" y="1260">Wall time</text>
 <line class="grid" x1="58.0" x2="58.0" y1="1272" y2="1456"/>
 <text class="tick" x="58.0" y="1470" text-anchor="middle">0</text>
-<line class="grid" x1="93.0" x2="93.0" y1="1272" y2="1456"/>
-<text class="tick" x="93.0" y="1470" text-anchor="middle">1</text>
-<line class="grid" x1="128.0" x2="128.0" y1="1272" y2="1456"/>
-<text class="tick" x="128.0" y="1470" text-anchor="middle">2</text>
-<line class="grid" x1="163.0" x2="163.0" y1="1272" y2="1456"/>
-<text class="tick" x="163.0" y="1470" text-anchor="middle">3</text>
+<line class="grid" x1="86.0" x2="86.0" y1="1272" y2="1456"/>
+<text class="tick" x="86.0" y="1470" text-anchor="middle">1</text>
+<line class="grid" x1="114.0" x2="114.0" y1="1272" y2="1456"/>
+<text class="tick" x="114.0" y="1470" text-anchor="middle">2</text>
+<line class="grid" x1="142.0" x2="142.0" y1="1272" y2="1456"/>
+<text class="tick" x="142.0" y="1470" text-anchor="middle">3</text>
+<line class="grid" x1="170.0" x2="170.0" y1="1272" y2="1456"/>
+<text class="tick" x="170.0" y="1470" text-anchor="middle">4</text>
 <line class="grid" x1="198.0" x2="198.0" y1="1272" y2="1456"/>
-<text class="tick" x="198.0" y="1470" text-anchor="middle">4</text>
+<text class="tick" x="198.0" y="1470" text-anchor="middle">5</text>
 <text class="tick" x="204.2" y="1470">s</text>
 <text class="tool" x="4.0" y="1299.5">aws s3</text>
-<path class="default" d="M58.0,1278.0H155.2Q158.2,1278.0 158.2,1281.0V1285.0Q158.2,1288.0 155.2,1288.0H58.0Z"/>
-<text class="val" x="163.2" y="1286.5">2.86 s</text>
-<path class="s0" d="M58.0,1290.0H162.2Q165.2,1290.0 165.2,1293.0V1297.0Q165.2,1300.0 162.2,1300.0H58.0Z"/>
-<text class="val" x="170.2" y="1298.5">3.06 s</text>
-<path class="s1" d="M58.0,1302.0H157.3Q160.3,1302.0 160.3,1305.0V1309.0Q160.3,1312.0 157.3,1312.0H58.0Z"/>
-<text class="val" x="165.3" y="1310.5">2.92 s</text>
+<path class="default" d="M58.0,1278.0H164.5Q167.5,1278.0 167.5,1281.0V1285.0Q167.5,1288.0 164.5,1288.0H58.0Z"/>
+<text class="val" x="172.5" y="1286.5">3.91 s</text>
+<path class="s0" d="M58.0,1290.0H163.9Q166.9,1290.0 166.9,1293.0V1297.0Q166.9,1300.0 163.9,1300.0H58.0Z"/>
+<text class="val" x="171.9" y="1298.5">3.89 s</text>
+<path class="s1" d="M58.0,1302.0H168.5Q171.5,1302.0 171.5,1305.0V1309.0Q171.5,1312.0 168.5,1312.0H58.0Z"/>
+<text class="val" x="176.5" y="1310.5">4.05 s</text>
 <rect class="band" x="0.0" y="1318" width="264.0" height="46" rx="4"/>
 <text class="tool me" x="4.0" y="1345.5">aws3</text>
-<path class="default" d="M58.0,1324.0H149.6Q152.6,1324.0 152.6,1327.0V1331.0Q152.6,1334.0 149.6,1334.0H58.0Z"/>
-<text class="val me" x="157.6" y="1332.5">2.70 s</text>
-<path class="s0" d="M58.0,1336.0H144.5Q147.5,1336.0 147.5,1339.0V1343.0Q147.5,1346.0 144.5,1346.0H58.0Z"/>
-<text class="val me" x="152.5" y="1344.5">2.56 s</text>
-<path class="s1" d="M58.0,1348.0H166.9Q169.9,1348.0 169.9,1351.0V1355.0Q169.9,1358.0 166.9,1358.0H58.0Z"/>
-<text class="val me" x="174.9" y="1356.5">3.20 s</text>
+<path class="default" d="M58.0,1324.0H153.5Q156.5,1324.0 156.5,1327.0V1331.0Q156.5,1334.0 153.5,1334.0H58.0Z"/>
+<text class="val me" x="161.5" y="1332.5">3.52 s</text>
+<path class="s0" d="M58.0,1336.0H156.8Q159.8,1336.0 159.8,1339.0V1343.0Q159.8,1346.0 156.8,1346.0H58.0Z"/>
+<text class="val me" x="164.8" y="1344.5">3.63 s</text>
+<path class="s1" d="M58.0,1348.0H179.6Q182.6,1348.0 182.6,1351.0V1355.0Q182.6,1358.0 179.6,1358.0H58.0Z"/>
+<text class="val me" x="187.6" y="1356.5">4.45 s</text>
 <text class="tool" x="4.0" y="1391.5">s5cmd</text>
-<path class="default" d="M58.0,1370.0H147.1Q150.1,1370.0 150.1,1373.0V1377.0Q150.1,1380.0 147.1,1380.0H58.0Z"/>
-<text class="val" x="155.1" y="1378.5">2.63 s</text>
-<path class="s0" d="M58.0,1382.0H139.9Q142.9,1382.0 142.9,1385.0V1389.0Q142.9,1392.0 139.9,1392.0H58.0Z"/>
-<text class="val" x="147.9" y="1390.5">2.43 s</text>
-<path class="s1" d="M58.0,1394.0H170.3Q173.3,1394.0 173.3,1397.0V1401.0Q173.3,1404.0 170.3,1404.0H58.0Z"/>
-<text class="val" x="178.3" y="1402.5">3.29 s</text>
+<path class="default" d="M58.0,1370.0H158.8Q161.8,1370.0 161.8,1373.0V1377.0Q161.8,1380.0 158.8,1380.0H58.0Z"/>
+<text class="val" x="166.8" y="1378.5">3.71 s</text>
+<path class="s0" d="M58.0,1382.0H154.1Q157.1,1382.0 157.1,1385.0V1389.0Q157.1,1392.0 154.1,1392.0H58.0Z"/>
+<text class="val" x="162.1" y="1390.5">3.54 s</text>
+<path class="s1" d="M58.0,1394.0H167.1Q170.1,1394.0 170.1,1397.0V1401.0Q170.1,1404.0 167.1,1404.0H58.0Z"/>
+<text class="val" x="175.1" y="1402.5">4.00 s</text>
 <text class="tool" x="4.0" y="1437.5">s7cmd</text>
-<path class="default" d="M58.0,1416.0H163.9Q166.9,1416.0 166.9,1419.0V1423.0Q166.9,1426.0 163.9,1426.0H58.0Z"/>
-<text class="val" x="171.9" y="1424.5">3.11 s</text>
-<path class="s0" d="M58.0,1428.0H160.4Q163.4,1428.0 163.4,1431.0V1435.0Q163.4,1438.0 160.4,1438.0H58.0Z"/>
-<text class="val" x="168.4" y="1436.5">3.01 s</text>
-<path class="s1" d="M58.0,1440.0H178.3Q181.3,1440.0 181.3,1443.0V1447.0Q181.3,1450.0 178.3,1450.0H58.0Z"/>
-<text class="val" x="186.3" y="1448.5">3.52 s</text>
+<path class="default" d="M58.0,1416.0H185.4Q188.4,1416.0 188.4,1419.0V1423.0Q188.4,1426.0 185.4,1426.0H58.0Z"/>
+<text class="val" x="193.4" y="1424.5">4.66 s</text>
+<path class="s0" d="M58.0,1428.0H171.4Q174.4,1428.0 174.4,1431.0V1435.0Q174.4,1438.0 171.4,1438.0H58.0Z"/>
+<text class="val" x="179.4" y="1436.5">4.16 s</text>
+<path class="s1" d="M58.0,1440.0H180.1Q183.1,1440.0 183.1,1443.0V1447.0Q183.1,1450.0 180.1,1450.0H58.0Z"/>
+<text class="val" x="188.1" y="1448.5">4.47 s</text>
 <line class="axis" x1="58.0" x2="58.0" y1="1272" y2="1456"/>
 <text class="sub" x="288.0" y="1260">CPU time</text>
 <line class="grid" x1="346.0" x2="346.0" y1="1272" y2="1456"/>
 <text class="tick" x="346.0" y="1470" text-anchor="middle">0</text>
-<line class="grid" x1="381.0" x2="381.0" y1="1272" y2="1456"/>
-<text class="tick" x="381.0" y="1470" text-anchor="middle">0.5</text>
-<line class="grid" x1="416.0" x2="416.0" y1="1272" y2="1456"/>
-<text class="tick" x="416.0" y="1470" text-anchor="middle">1</text>
-<line class="grid" x1="451.0" x2="451.0" y1="1272" y2="1456"/>
-<text class="tick" x="451.0" y="1470" text-anchor="middle">1.5</text>
+<line class="grid" x1="392.7" x2="392.7" y1="1272" y2="1456"/>
+<text class="tick" x="392.7" y="1470" text-anchor="middle">1</text>
+<line class="grid" x1="439.3" x2="439.3" y1="1272" y2="1456"/>
+<text class="tick" x="439.3" y="1470" text-anchor="middle">2</text>
 <line class="grid" x1="486.0" x2="486.0" y1="1272" y2="1456"/>
-<text class="tick" x="486.0" y="1470" text-anchor="middle">2</text>
+<text class="tick" x="486.0" y="1470" text-anchor="middle">3</text>
 <text class="tick" x="492.1" y="1470">s</text>
 <text class="tool" x="292.0" y="1299.5">aws s3</text>
-<path class="default" d="M346.0,1278.0H421.2Q424.2,1278.0 424.2,1281.0V1285.0Q424.2,1288.0 421.2,1288.0H346.0Z"/>
-<text class="val" x="429.2" y="1286.5">1.12 s</text>
-<path class="s0" d="M346.0,1290.0H426.7Q429.7,1290.0 429.7,1293.0V1297.0Q429.7,1300.0 426.7,1300.0H346.0Z"/>
-<text class="val" x="434.7" y="1298.5">1.20 s</text>
-<path class="s1" d="M346.0,1302.0H447.2Q450.2,1302.0 450.2,1305.0V1309.0Q450.2,1312.0 447.2,1312.0H346.0Z"/>
-<text class="val" x="455.2" y="1310.5">1.49 s</text>
+<path class="default" d="M346.0,1278.0H422.0Q425.0,1278.0 425.0,1281.0V1285.0Q425.0,1288.0 422.0,1288.0H346.0Z"/>
+<text class="val" x="430.0" y="1286.5">1.69 s</text>
+<path class="s0" d="M346.0,1290.0H421.5Q424.5,1290.0 424.5,1293.0V1297.0Q424.5,1300.0 421.5,1300.0H346.0Z"/>
+<text class="val" x="429.5" y="1298.5">1.68 s</text>
+<path class="s1" d="M346.0,1302.0H421.5Q424.5,1302.0 424.5,1305.0V1309.0Q424.5,1312.0 421.5,1312.0H346.0Z"/>
+<text class="val" x="429.5" y="1310.5">1.68 s</text>
 <rect class="band" x="288.0" y="1318" width="264.0" height="46" rx="4"/>
 <text class="tool me" x="292.0" y="1345.5">aws3</text>
-<path class="default" d="M346.0,1324.0H386.2Q389.2,1324.0 389.2,1327.0V1331.0Q389.2,1334.0 386.2,1334.0H346.0Z"/>
-<text class="val me" x="394.2" y="1332.5">0.62 s</text>
-<path class="s0" d="M346.0,1336.0H389.3Q392.3,1336.0 392.3,1339.0V1343.0Q392.3,1346.0 389.3,1346.0H346.0Z"/>
-<text class="val me" x="397.3" y="1344.5">0.66 s</text>
-<path class="s1" d="M346.0,1348.0H440.1Q443.1,1348.0 443.1,1351.0V1355.0Q443.1,1358.0 440.1,1358.0H346.0Z"/>
-<text class="val me" x="448.1" y="1356.5">1.39 s</text>
+<path class="default" d="M346.0,1324.0H388.0Q391.0,1324.0 391.0,1327.0V1331.0Q391.0,1334.0 388.0,1334.0H346.0Z"/>
+<text class="val me" x="396.0" y="1332.5">0.96 s</text>
+<path class="s0" d="M346.0,1336.0H396.0Q399.0,1336.0 399.0,1339.0V1343.0Q399.0,1346.0 396.0,1346.0H346.0Z"/>
+<text class="val me" x="404.0" y="1344.5">1.14 s</text>
+<path class="s1" d="M346.0,1348.0H423.6Q426.6,1348.0 426.6,1351.0V1355.0Q426.6,1358.0 423.6,1358.0H346.0Z"/>
+<text class="val me" x="431.6" y="1356.5">1.73 s</text>
 <text class="tool" x="292.0" y="1391.5">s5cmd</text>
-<path class="default" d="M346.0,1370.0H395.4Q398.4,1370.0 398.4,1373.0V1377.0Q398.4,1380.0 395.4,1380.0H346.0Z"/>
-<text class="val" x="403.4" y="1378.5">0.75 s</text>
-<path class="s0" d="M346.0,1382.0H405.7Q408.7,1382.0 408.7,1385.0V1389.0Q408.7,1392.0 405.7,1392.0H346.0Z"/>
-<text class="val" x="413.7" y="1390.5">0.90 s</text>
-<path class="s1" d="M346.0,1394.0H462.9Q465.9,1394.0 465.9,1397.0V1401.0Q465.9,1404.0 462.9,1404.0H346.0Z"/>
-<text class="val" x="470.9" y="1402.5">1.71 s</text>
+<path class="default" d="M346.0,1370.0H394.6Q397.6,1370.0 397.6,1373.0V1377.0Q397.6,1380.0 394.6,1380.0H346.0Z"/>
+<text class="val" x="402.6" y="1378.5">1.11 s</text>
+<path class="s0" d="M346.0,1382.0H415.6Q418.6,1382.0 418.6,1385.0V1389.0Q418.6,1392.0 415.6,1392.0H346.0Z"/>
+<text class="val" x="423.6" y="1390.5">1.56 s</text>
+<path class="s1" d="M346.0,1394.0H464.5Q467.5,1394.0 467.5,1397.0V1401.0Q467.5,1404.0 464.5,1404.0H346.0Z"/>
+<text class="val" x="472.5" y="1402.5">2.60 s</text>
 <text class="tool" x="292.0" y="1437.5">s7cmd</text>
-<path class="default" d="M346.0,1416.0H426.3Q429.3,1416.0 429.3,1419.0V1423.0Q429.3,1426.0 426.3,1426.0H346.0Z"/>
-<text class="val" x="434.3" y="1424.5">1.19 s</text>
-<path class="s0" d="M346.0,1428.0H439.3Q442.3,1428.0 442.3,1431.0V1435.0Q442.3,1438.0 439.3,1438.0H346.0Z"/>
-<text class="val" x="447.3" y="1436.5">1.38 s</text>
-<path class="s1" d="M346.0,1440.0H478.9Q481.9,1440.0 481.9,1443.0V1447.0Q481.9,1450.0 478.9,1450.0H346.0Z"/>
-<text class="val" x="486.9" y="1448.5">1.94 s</text>
+<path class="default" d="M346.0,1416.0H427.8Q430.8,1416.0 430.8,1419.0V1423.0Q430.8,1426.0 427.8,1426.0H346.0Z"/>
+<text class="val" x="435.8" y="1424.5">1.82 s</text>
+<path class="s0" d="M346.0,1428.0H427.2Q430.2,1428.0 430.2,1431.0V1435.0Q430.2,1438.0 427.2,1438.0H346.0Z"/>
+<text class="val" x="435.2" y="1436.5">1.81 s</text>
+<path class="s1" d="M346.0,1440.0H450.7Q453.7,1440.0 453.7,1443.0V1447.0Q453.7,1450.0 450.7,1450.0H346.0Z"/>
+<text class="val" x="458.7" y="1448.5">2.31 s</text>
 <line class="axis" x1="346.0" x2="346.0" y1="1272" y2="1456"/>
 <text class="sub" x="576.0" y="1260">Memory</text>
 <line class="grid" x1="634.0" x2="634.0" y1="1272" y2="1456"/>
@@ -648,34 +648,34 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <text class="tick" x="774.0" y="1470" text-anchor="middle">600</text>
 <text class="tick" x="786.5" y="1470">MiB</text>
 <text class="tool" x="580.0" y="1299.5">aws s3</text>
-<path class="default" d="M634.0,1278.0H670.3Q673.3,1278.0 673.3,1281.0V1285.0Q673.3,1288.0 670.3,1288.0H634.0Z"/>
-<text class="val" x="678.3" y="1286.5">169 MiB</text>
+<path class="default" d="M634.0,1278.0H670.4Q673.4,1278.0 673.4,1281.0V1285.0Q673.4,1288.0 670.4,1288.0H634.0Z"/>
+<text class="val" x="678.4" y="1286.5">169 MiB</text>
 <path class="s0" d="M634.0,1290.0H670.3Q673.3,1290.0 673.3,1293.0V1297.0Q673.3,1300.0 670.3,1300.0H634.0Z"/>
 <text class="val" x="678.3" y="1298.5">168 MiB</text>
-<path class="s1" d="M634.0,1302.0H670.3Q673.3,1302.0 673.3,1305.0V1309.0Q673.3,1312.0 670.3,1312.0H634.0Z"/>
-<text class="val" x="678.3" y="1310.5">168 MiB</text>
+<path class="s1" d="M634.0,1302.0H670.4Q673.4,1302.0 673.4,1305.0V1309.0Q673.4,1312.0 670.4,1312.0H634.0Z"/>
+<text class="val" x="678.4" y="1310.5">169 MiB</text>
 <rect class="band" x="576.0" y="1318" width="264.0" height="46" rx="4"/>
 <text class="tool me" x="580.0" y="1345.5">aws3</text>
-<path class="default" d="M634.0,1324.0H642.6Q645.6,1324.0 645.6,1327.0V1331.0Q645.6,1334.0 642.6,1334.0H634.0Z"/>
-<text class="val me" x="650.6" y="1332.5">49.6 MiB</text>
-<path class="s0" d="M634.0,1336.0H641.2Q644.2,1336.0 644.2,1339.0V1343.0Q644.2,1346.0 641.2,1346.0H634.0Z"/>
-<text class="val me" x="649.2" y="1344.5">43.7 MiB</text>
-<path class="s1" d="M634.0,1348.0H650.2Q653.2,1348.0 653.2,1351.0V1355.0Q653.2,1358.0 650.2,1358.0H634.0Z"/>
-<text class="val me" x="658.2" y="1356.5">82.2 MiB</text>
+<path class="default" d="M634.0,1324.0H640.8Q643.8,1324.0 643.8,1327.0V1331.0Q643.8,1334.0 640.8,1334.0H634.0Z"/>
+<text class="val me" x="648.8" y="1332.5">42.1 MiB</text>
+<path class="s0" d="M634.0,1336.0H641.7Q644.7,1336.0 644.7,1339.0V1343.0Q644.7,1346.0 641.7,1346.0H634.0Z"/>
+<text class="val me" x="649.7" y="1344.5">45.9 MiB</text>
+<path class="s1" d="M634.0,1348.0H649.4Q652.4,1348.0 652.4,1351.0V1355.0Q652.4,1358.0 649.4,1358.0H634.0Z"/>
+<text class="val me" x="657.4" y="1356.5">78.9 MiB</text>
 <text class="tool" x="580.0" y="1391.5">s5cmd</text>
 <path class="default" d="M634.0,1370.0H637.8Q640.8,1370.0 640.8,1373.0V1377.0Q640.8,1380.0 637.8,1380.0H634.0Z"/>
-<text class="val" x="645.8" y="1378.5">29.1 MiB</text>
-<path class="s0" d="M634.0,1382.0H638.4Q641.4,1382.0 641.4,1385.0V1389.0Q641.4,1392.0 638.4,1392.0H634.0Z"/>
-<text class="val" x="646.4" y="1390.5">31.9 MiB</text>
+<text class="val" x="645.8" y="1378.5">29.2 MiB</text>
+<path class="s0" d="M634.0,1382.0H638.5Q641.5,1382.0 641.5,1385.0V1389.0Q641.5,1392.0 638.5,1392.0H634.0Z"/>
+<text class="val" x="646.5" y="1390.5">32.3 MiB</text>
 <path class="s1" d="M634.0,1394.0H639.5Q642.5,1394.0 642.5,1397.0V1401.0Q642.5,1404.0 639.5,1404.0H634.0Z"/>
-<text class="val" x="647.5" y="1402.5">36.3 MiB</text>
+<text class="val" x="647.5" y="1402.5">36.2 MiB</text>
 <text class="tool" x="580.0" y="1437.5">s7cmd</text>
-<path class="default" d="M634.0,1416.0H705.6Q708.6,1416.0 708.6,1419.0V1423.0Q708.6,1426.0 705.6,1426.0H634.0Z"/>
-<text class="val" x="713.6" y="1424.5">320 MiB</text>
-<path class="s0" d="M634.0,1428.0H682.5Q685.5,1428.0 685.5,1431.0V1435.0Q685.5,1438.0 682.5,1438.0H634.0Z"/>
-<text class="val" x="690.5" y="1436.5">221 MiB</text>
-<path class="s1" d="M634.0,1440.0H755.9Q758.9,1440.0 758.9,1443.0V1447.0Q758.9,1450.0 755.9,1450.0H634.0Z"/>
-<text class="val" x="763.9" y="1448.5">535 MiB</text>
+<path class="default" d="M634.0,1416.0H704.0Q707.0,1416.0 707.0,1419.0V1423.0Q707.0,1426.0 704.0,1426.0H634.0Z"/>
+<text class="val" x="712.0" y="1424.5">313 MiB</text>
+<path class="s0" d="M634.0,1428.0H681.3Q684.3,1428.0 684.3,1431.0V1435.0Q684.3,1438.0 681.3,1438.0H634.0Z"/>
+<text class="val" x="689.3" y="1436.5">216 MiB</text>
+<path class="s1" d="M634.0,1440.0H755.6Q758.6,1440.0 758.6,1443.0V1447.0Q758.6,1450.0 755.6,1450.0H634.0Z"/>
+<text class="val" x="763.6" y="1448.5">534 MiB</text>
 <line class="axis" x1="634.0" x2="634.0" y1="1272" y2="1456"/>
 <rect class="default" x="0" y="1484" width="12" height="12" rx="3"/>
 <text class="legend" x="18" y="1494.5">default settings</text>
