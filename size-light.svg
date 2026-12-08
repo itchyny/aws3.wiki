@@ -39,10 +39,10 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <text class="val" x="312.7" y="80.5">70.3 MiB</text>
 <rect class="band" x="0.0" y="88" width="408.0" height="34" rx="4"/>
 <text class="tool me" x="4.0" y="109.5">aws3</text>
-<path class="s0" d="M58.0,94.0H72.1Q75.1,94.0 75.1,97.0V101.0Q75.1,104.0 72.1,104.0H58.0Z"/>
-<text class="val me" x="80.1" y="102.5">4.8 MiB</text>
-<path class="s1" d="M58.0,106.0H71.4Q74.4,106.0 74.4,109.0V113.0Q74.4,116.0 71.4,116.0H58.0Z"/>
-<text class="val me" x="79.4" y="114.5">4.6 MiB</text>
+<path class="s0" d="M58.0,94.0H72.2Q75.2,94.0 75.2,97.0V101.0Q75.2,104.0 72.2,104.0H58.0Z"/>
+<text class="val me" x="80.2" y="102.5">4.8 MiB</text>
+<path class="s1" d="M58.0,106.0H71.5Q74.5,106.0 74.5,109.0V113.0Q74.5,116.0 71.5,116.0H58.0Z"/>
+<text class="val me" x="79.5" y="114.5">4.6 MiB</text>
 <text class="tool" x="4.0" y="143.5">s5cmd</text>
 <path class="s0" d="M58.0,128.0H72.1Q75.1,128.0 75.1,131.0V135.0Q75.1,138.0 72.1,138.0H58.0Z"/>
 <text class="val" x="80.1" y="136.5">4.8 MiB</text>
@@ -72,9 +72,9 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <rect class="band" x="432.0" y="88" width="408.0" height="34" rx="4"/>
 <text class="tool me" x="436.0" y="109.5">aws3</text>
 <path class="s0" d="M490.0,94.0H498.1Q501.1,94.0 501.1,97.0V101.0Q501.1,104.0 498.1,104.0H490.0Z"/>
-<text class="val me" x="506.1" y="102.5">11.7 MiB</text>
+<text class="val me" x="506.1" y="102.5">11.8 MiB</text>
 <path class="s1" d="M490.0,106.0H497.0Q500.0,106.0 500.0,109.0V113.0Q500.0,116.0 497.0,116.0H490.0Z"/>
-<text class="val me" x="505.0" y="114.5">10.5 MiB</text>
+<text class="val me" x="505.0" y="114.5">10.6 MiB</text>
 <text class="tool" x="436.0" y="143.5">s5cmd</text>
 <path class="s0" d="M490.0,128.0H502.9Q505.9,128.0 505.9,131.0V135.0Q505.9,138.0 502.9,138.0H490.0Z"/>
 <text class="val" x="510.9" y="136.5">16.8 MiB</text>
